@@ -1,0 +1,18 @@
+model_name: bert-base-multilingual-cased
+languages:
+  - en
+  - de
+n_sentences_per_language: 60
+random_seed: 42
+attribution_methods:
+  - gradient_saliency
+  - integrated_gradients
+  - perturbation
+aggregation_levels:
+  - subword
+  - word
+  - span
+paths:
+  sentences_dir: data/sentences
+  attributions_dir: results/attributions
+  report_dir: results/report
