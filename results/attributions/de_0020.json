@@ -1,0 +1,72 @@
+{
+  "sentence_id": "de_0020",
+  "language": "de",
+  "text": "Die alte Uhr blieb nach dem Sturm stehen.",
+  "masked_word_index": 5,
+  "tokens": [
+    {
+      "subword": "Die",
+      "word_index": 0
+    },
+    {
+      "subword": "alte",
+      "word_index": 1
+    },
+    {
+      "subword": "Uhr",
+      "word_index": 2
+    },
+    {
+      "subword": "blieb",
+      "word_index": 3
+    },
+    {
+      "subword": "nach",
+      "word_index": 4
+    },
+    {
+      "subword": "Sturm",
+      "word_index": 6
+    },
+    {
+      "subword": "stehen",
+      "word_index": 7
+    },
+    {
+      "subword": ".",
+      "word_index": 7
+    }
+  ],
+  "scores": {
+    "gradient_saliency": [
+      2.764219,
+      5.337183,
+      8.78161,
+      6.827779,
+      7.245412,
+      14.457004,
+      6.645654,
+      3.591687
+    ],
+    "integrated_gradients": [
+      12.362709,
+      19.665382,
+      27.872301,
+      25.348909,
+      28.473738,
+      37.45797,
+      23.858038,
+      16.797935
+    ],
+    "perturbation": [
+      1.539965,
+      1.003056,
+      0.123903,
+      1.820374,
+      6.212689,
+      6.913356,
+      0.049876,
+      0.138601
+    ]
+  }
+}

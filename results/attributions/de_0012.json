@@ -1,0 +1,100 @@
+{
+  "sentence_id": "de_0012",
+  "language": "de",
+  "text": "Das Unternehmen meldete Rekordgewinne in diesem Quartal.",
+  "masked_word_index": 4,
+  "tokens": [
+    {
+      "subword": "Das",
+      "word_index": 0
+    },
+    {
+      "subword": "Unternehmen",
+      "word_index": 1
+    },
+    {
+      "subword": "me",
+      "word_index": 2
+    },
+    {
+      "subword": "##ldet",
+      "word_index": 2
+    },
+    {
+      "subword": "##e",
+      "word_index": 2
+    },
+    {
+      "subword": "Rekord",
+      "word_index": 3
+    },
+    {
+      "subword": "##ge",
+      "word_index": 3
+    },
+    {
+      "subword": "##win",
+      "word_index": 3
+    },
+    {
+      "subword": "##ne",
+      "word_index": 3
+    },
+    {
+      "subword": "diesem",
+      "word_index": 5
+    },
+    {
+      "subword": "Quartal",
+      "word_index": 6
+    },
+    {
+      "subword": ".",
+      "word_index": 6
+    }
+  ],
+  "scores": {
+    "gradient_saliency": [
+      2.9012,
+      5.036449,
+      2.8778,
+      5.002964,
+      2.097907,
+      5.573217,
+      2.260121,
+      5.054084,
+      3.285682,
+      15.772473,
+      16.575382,
+      4.443738
+    ],
+    "integrated_gradients": [
+      12.105902,
+      18.566597,
+      13.167316,
+      20.462423,
+      10.885875,
+      18.462511,
+      11.674584,
+      18.03517,
+      13.956736,
+      33.284771,
+      44.571831,
+      18.129992
+    ],
+    "perturbation": [
+      1.184977,
+      0.63465,
+      0.036774,
+      0.175509,
+      0.061911,
+      0.703327,
+      0.636792,
+      1.349011,
+      0.733998,
+      4.679929,
+      2.258668,
+      0.8195
+    ]
+  }
+}

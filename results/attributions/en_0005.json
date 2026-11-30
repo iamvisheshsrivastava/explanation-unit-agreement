@@ -1,0 +1,79 @@
+{
+  "sentence_id": "en_0005",
+  "language": "en",
+  "text": "The committee rejected the proposal after a long debate.",
+  "masked_word_index": 2,
+  "tokens": [
+    {
+      "subword": "The",
+      "word_index": 0
+    },
+    {
+      "subword": "committee",
+      "word_index": 1
+    },
+    {
+      "subword": "the",
+      "word_index": 3
+    },
+    {
+      "subword": "proposal",
+      "word_index": 4
+    },
+    {
+      "subword": "after",
+      "word_index": 5
+    },
+    {
+      "subword": "a",
+      "word_index": 6
+    },
+    {
+      "subword": "long",
+      "word_index": 7
+    },
+    {
+      "subword": "debate",
+      "word_index": 8
+    },
+    {
+      "subword": ".",
+      "word_index": 8
+    }
+  ],
+  "scores": {
+    "gradient_saliency": [
+      3.909224,
+      11.887606,
+      3.880749,
+      12.886007,
+      6.647093,
+      2.150205,
+      3.930929,
+      7.283908,
+      4.870556
+    ],
+    "integrated_gradients": [
+      13.576112,
+      28.821659,
+      17.834839,
+      30.181774,
+      21.029226,
+      12.526772,
+      16.065096,
+      22.314814,
+      18.996498
+    ],
+    "perturbation": [
+      0.685586,
+      0.491487,
+      0.674434,
+      4.216165,
+      3.655505,
+      1.726634,
+      1.140407,
+      1.704291,
+      1.332747
+    ]
+  }
+}

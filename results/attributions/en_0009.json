@@ -1,0 +1,79 @@
+{
+  "sentence_id": "en_0009",
+  "language": "en",
+  "text": "The museum extended its hours for the summer exhibit.",
+  "masked_word_index": 1,
+  "tokens": [
+    {
+      "subword": "The",
+      "word_index": 0
+    },
+    {
+      "subword": "extended",
+      "word_index": 2
+    },
+    {
+      "subword": "its",
+      "word_index": 3
+    },
+    {
+      "subword": "hours",
+      "word_index": 4
+    },
+    {
+      "subword": "for",
+      "word_index": 5
+    },
+    {
+      "subword": "the",
+      "word_index": 6
+    },
+    {
+      "subword": "summer",
+      "word_index": 7
+    },
+    {
+      "subword": "exhibit",
+      "word_index": 8
+    },
+    {
+      "subword": ".",
+      "word_index": 8
+    }
+  ],
+  "scores": {
+    "gradient_saliency": [
+      4.376181,
+      7.048728,
+      5.019627,
+      7.714328,
+      2.430733,
+      2.161217,
+      5.706835,
+      10.119431,
+      3.463777
+    ],
+    "integrated_gradients": [
+      19.662119,
+      24.497335,
+      17.383232,
+      22.257969,
+      11.29324,
+      10.187361,
+      16.393864,
+      27.812082,
+      14.357715
+    ],
+    "perturbation": [
+      5.335365,
+      0.769075,
+      2.018305,
+      2.144117,
+      0.445855,
+      0.540866,
+      1.507209,
+      3.388127,
+      0.990525
+    ]
+  }
+}

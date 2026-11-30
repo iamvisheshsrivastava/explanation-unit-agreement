@@ -1,0 +1,107 @@
+{
+  "sentence_id": "en_0013",
+  "language": "en",
+  "text": "She whispered the answer so no one else could hear.",
+  "masked_word_index": 2,
+  "tokens": [
+    {
+      "subword": "She",
+      "word_index": 0
+    },
+    {
+      "subword": "w",
+      "word_index": 1
+    },
+    {
+      "subword": "##his",
+      "word_index": 1
+    },
+    {
+      "subword": "##pere",
+      "word_index": 1
+    },
+    {
+      "subword": "##d",
+      "word_index": 1
+    },
+    {
+      "subword": "answer",
+      "word_index": 3
+    },
+    {
+      "subword": "so",
+      "word_index": 4
+    },
+    {
+      "subword": "no",
+      "word_index": 5
+    },
+    {
+      "subword": "one",
+      "word_index": 6
+    },
+    {
+      "subword": "else",
+      "word_index": 7
+    },
+    {
+      "subword": "could",
+      "word_index": 8
+    },
+    {
+      "subword": "hear",
+      "word_index": 9
+    },
+    {
+      "subword": ".",
+      "word_index": 9
+    }
+  ],
+  "scores": {
+    "gradient_saliency": [
+      3.691232,
+      3.833312,
+      6.101686,
+      7.559649,
+      3.232062,
+      21.115484,
+      4.897832,
+      2.617946,
+      2.394059,
+      3.028293,
+      4.312142,
+      5.215179,
+      3.653174
+    ],
+    "integrated_gradients": [
+      12.123716,
+      12.083128,
+      17.895302,
+      18.605984,
+      12.957127,
+      45.171249,
+      16.091139,
+      9.42475,
+      8.931931,
+      12.817918,
+      11.27371,
+      15.283928,
+      11.983308
+    ],
+    "perturbation": [
+      0.30515,
+      2.231729,
+      0.378102,
+      0.063629,
+      2.589587,
+      5.227123,
+      1.753574,
+      1.110888,
+      0.925266,
+      1.137132,
+      1.826374,
+      0.879835,
+      1.408287
+    ]
+  }
+}

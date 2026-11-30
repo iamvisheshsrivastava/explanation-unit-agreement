@@ -1,0 +1,93 @@
+{
+  "sentence_id": "de_0008",
+  "language": "de",
+  "text": "Unser Team gewann das Spiel trotz der Verletzungen.",
+  "masked_word_index": 2,
+  "tokens": [
+    {
+      "subword": "Un",
+      "word_index": 0
+    },
+    {
+      "subword": "##ser",
+      "word_index": 0
+    },
+    {
+      "subword": "Team",
+      "word_index": 1
+    },
+    {
+      "subword": "das",
+      "word_index": 3
+    },
+    {
+      "subword": "Spiel",
+      "word_index": 4
+    },
+    {
+      "subword": "trotz",
+      "word_index": 5
+    },
+    {
+      "subword": "der",
+      "word_index": 6
+    },
+    {
+      "subword": "Ver",
+      "word_index": 7
+    },
+    {
+      "subword": "##letzung",
+      "word_index": 7
+    },
+    {
+      "subword": "##en",
+      "word_index": 7
+    },
+    {
+      "subword": ".",
+      "word_index": 7
+    }
+  ],
+  "scores": {
+    "gradient_saliency": [
+      10.465473,
+      9.314229,
+      8.669117,
+      5.950921,
+      12.957168,
+      10.764205,
+      3.899403,
+      2.85438,
+      8.65035,
+      3.270308,
+      6.413403
+    ],
+    "integrated_gradients": [
+      16.58919,
+      19.045893,
+      21.733812,
+      20.371531,
+      30.539595,
+      30.886469,
+      16.045532,
+      14.078298,
+      26.643829,
+      12.905579,
+      15.619008
+    ],
+    "perturbation": [
+      0.096106,
+      0.88225,
+      0.646211,
+      2.630484,
+      0.913917,
+      3.390603,
+      0.065458,
+      0.294151,
+      3.047606,
+      0.33406,
+      0.54742
+    ]
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "sentence_id": "de_0014",
+  "language": "de",
+  "text": "Die Brücke wurde wegen Notreparaturen gesperrt.",
+  "masked_word_index": 1,
+  "tokens": [
+    {
+      "subword": "Die",
+      "word_index": 0
+    },
+    {
+      "subword": "wurde",
+      "word_index": 2
+    },
+    {
+      "subword": "wegen",
+      "word_index": 3
+    },
+    {
+      "subword": "Notre",
+      "word_index": 4
+    },
+    {
+      "subword": "##para",
+      "word_index": 4
+    },
+    {
+      "subword": "##ture",
+      "word_index": 4
+    },
+    {
+      "subword": "##n",
+      "word_index": 4
+    },
+    {
+      "subword": "ge",
+      "word_index": 5
+    },
+    {
+      "subword": "##sper",
+      "word_index": 5
+    },
+    {
+      "subword": "##rt",
+      "word_index": 5
+    },
+    {
+      "subword": ".",
+      "word_index": 5
+    }
+  ],
+  "scores": {
+    "gradient_saliency": [
+      9.046042,
+      9.945065,
+      12.199728,
+      23.822382,
+      21.553953,
+      11.121434,
+      5.302773,
+      7.210021,
+      29.171625,
+      7.670774,
+      7.048943
+    ],
+    "integrated_gradients": [
+      22.854906,
+      27.638634,
+      31.962154,
+      49.985691,
+      34.796947,
+      26.13225,
+      16.492653,
+      17.63896,
+      48.531139,
+      19.879099,
+      20.026402
+    ],
+    "perturbation": [
+      6.14032,
+      2.12363,
+      1.796296,
+      0.956859,
+      0.518238,
+      2.274177,
+      1.316059,
+      0.751945,
+      1.810241,
+      0.486992,
+      0.736941
+    ]
+  }
+}

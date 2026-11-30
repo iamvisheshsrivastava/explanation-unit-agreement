@@ -1,0 +1,156 @@
+{
+  "sentence_id": "de_0010",
+  "language": "de",
+  "text": "Ein plötzliches Geräusch erschreckte den schlafenden Hund.",
+  "masked_word_index": 4,
+  "tokens": [
+    {
+      "subword": "Ein",
+      "word_index": 0
+    },
+    {
+      "subword": "pl",
+      "word_index": 1
+    },
+    {
+      "subword": "##öt",
+      "word_index": 1
+    },
+    {
+      "subword": "##zlich",
+      "word_index": 1
+    },
+    {
+      "subword": "##es",
+      "word_index": 1
+    },
+    {
+      "subword": "G",
+      "word_index": 2
+    },
+    {
+      "subword": "##er",
+      "word_index": 2
+    },
+    {
+      "subword": "##äus",
+      "word_index": 2
+    },
+    {
+      "subword": "##ch",
+      "word_index": 2
+    },
+    {
+      "subword": "ers",
+      "word_index": 3
+    },
+    {
+      "subword": "##ch",
+      "word_index": 3
+    },
+    {
+      "subword": "##reck",
+      "word_index": 3
+    },
+    {
+      "subword": "##te",
+      "word_index": 3
+    },
+    {
+      "subword": "s",
+      "word_index": 5
+    },
+    {
+      "subword": "##ch",
+      "word_index": 5
+    },
+    {
+      "subword": "##la",
+      "word_index": 5
+    },
+    {
+      "subword": "##fend",
+      "word_index": 5
+    },
+    {
+      "subword": "##en",
+      "word_index": 5
+    },
+    {
+      "subword": "Hund",
+      "word_index": 6
+    },
+    {
+      "subword": ".",
+      "word_index": 6
+    }
+  ],
+  "scores": {
+    "gradient_saliency": [
+      10.282562,
+      2.797303,
+      4.349885,
+      6.558208,
+      2.028672,
+      3.480058,
+      2.193589,
+      4.622393,
+      2.310265,
+      6.149796,
+      2.191592,
+      4.283513,
+      3.283002,
+      2.98144,
+      2.474516,
+      3.333254,
+      6.3582,
+      3.843087,
+      10.487531,
+      5.789037
+    ],
+    "integrated_gradients": [
+      29.747419,
+      14.562435,
+      21.010565,
+      31.211723,
+      12.088182,
+      10.529263,
+      9.704063,
+      20.628521,
+      14.560902,
+      25.465975,
+      15.925667,
+      32.573772,
+      25.993639,
+      15.258232,
+      15.307391,
+      12.570202,
+      23.818792,
+      18.582306,
+      29.19968,
+      18.219933
+    ],
+    "perturbation": [
+      1.475473,
+      0.051611,
+      0.306199,
+      0.114649,
+      0.158932,
+      0.318643,
+      0.002729,
+      0.175411,
+      0.537785,
+      0.451332,
+      0.46863,
+      0.625742,
+      0.089935,
+      0.095407,
+      0.334303,
+      0.149645,
+      0.525905,
+      3.117254,
+      1.866596,
+      0.362318
+    ]
+  }
+}

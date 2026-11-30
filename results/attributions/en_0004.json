@@ -1,0 +1,72 @@
+{
+  "sentence_id": "en_0004",
+  "language": "en",
+  "text": "Heavy rain delayed the flight by two hours.",
+  "masked_word_index": 3,
+  "tokens": [
+    {
+      "subword": "Heavy",
+      "word_index": 0
+    },
+    {
+      "subword": "rain",
+      "word_index": 1
+    },
+    {
+      "subword": "delayed",
+      "word_index": 2
+    },
+    {
+      "subword": "flight",
+      "word_index": 4
+    },
+    {
+      "subword": "by",
+      "word_index": 5
+    },
+    {
+      "subword": "two",
+      "word_index": 6
+    },
+    {
+      "subword": "hours",
+      "word_index": 7
+    },
+    {
+      "subword": ".",
+      "word_index": 7
+    }
+  ],
+  "scores": {
+    "gradient_saliency": [
+      4.044459,
+      6.451412,
+      9.458881,
+      16.288866,
+      3.876828,
+      2.679512,
+      4.05047,
+      4.841697
+    ],
+    "integrated_gradients": [
+      12.631669,
+      18.327967,
+      26.678848,
+      30.72295,
+      14.561022,
+      9.686396,
+      13.138241,
+      13.78311
+    ],
+    "perturbation": [
+      0.950008,
+      0.084669,
+      2.484441,
+      4.626072,
+      1.37059,
+      0.674076,
+      1.080507,
+      0.436122
+    ]
+  }
+}

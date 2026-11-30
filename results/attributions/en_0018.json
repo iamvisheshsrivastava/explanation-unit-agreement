@@ -1,0 +1,72 @@
+{
+  "sentence_id": "en_0018",
+  "language": "en",
+  "text": "A thick fog covered the valley this morning.",
+  "masked_word_index": 1,
+  "tokens": [
+    {
+      "subword": "A",
+      "word_index": 0
+    },
+    {
+      "subword": "fog",
+      "word_index": 2
+    },
+    {
+      "subword": "covered",
+      "word_index": 3
+    },
+    {
+      "subword": "the",
+      "word_index": 4
+    },
+    {
+      "subword": "valley",
+      "word_index": 5
+    },
+    {
+      "subword": "this",
+      "word_index": 6
+    },
+    {
+      "subword": "morning",
+      "word_index": 7
+    },
+    {
+      "subword": ".",
+      "word_index": 7
+    }
+  ],
+  "scores": {
+    "gradient_saliency": [
+      5.967631,
+      19.553503,
+      8.755139,
+      3.381938,
+      7.743351,
+      6.409324,
+      9.321885,
+      4.799814
+    ],
+    "integrated_gradients": [
+      17.537041,
+      38.93383,
+      23.894314,
+      12.575944,
+      17.477352,
+      15.809003,
+      21.865801,
+      14.783436
+    ],
+    "perturbation": [
+      4.374061,
+      3.87702,
+      1.392442,
+      0.570628,
+      0.573883,
+      1.098894,
+      0.082371,
+      0.536669
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "sentence_id": "de_0011",
+  "language": "de",
+  "text": "Die Lehrerin erklärte den Satz mit einem einfachen Beispiel.",
+  "masked_word_index": 6,
+  "tokens": [
+    {
+      "subword": "Die",
+      "word_index": 0
+    },
+    {
+      "subword": "Lehrer",
+      "word_index": 1
+    },
+    {
+      "subword": "##in",
+      "word_index": 1
+    },
+    {
+      "subword": "erklärte",
+      "word_index": 2
+    },
+    {
+      "subword": "den",
+      "word_index": 3
+    },
+    {
+      "subword": "Satz",
+      "word_index": 4
+    },
+    {
+      "subword": "mit",
+      "word_index": 5
+    },
+    {
+      "subword": "einfachen",
+      "word_index": 7
+    },
+    {
+      "subword": "Beispiel",
+      "word_index": 8
+    },
+    {
+      "subword": ".",
+      "word_index": 8
+    }
+  ],
+  "scores": {
+    "gradient_saliency": [
+      2.278804,
+      3.571759,
+      2.38184,
+      5.958163,
+      2.025735,
+      5.057199,
+      4.791841,
+      10.561728,
+      8.769068,
+      3.423973
+    ],
+    "integrated_gradients": [
+      9.220452,
+      13.423173,
+      10.631359,
+      20.983896,
+      15.367619,
+      24.057823,
+      24.064005,
+      28.724548,
+      28.456947,
+      12.628437
+    ],
+    "perturbation": [
+      0.389553,
+      0.595291,
+      0.80179,
+      1.244718,
+      1.089718,
+      0.387461,
+      4.794463,
+      4.739669,
+      2.772223,
+      0.654079
+    ]
+  }
+}

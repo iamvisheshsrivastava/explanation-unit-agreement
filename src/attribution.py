@@ -64,12 +64,23 @@ def _word_indices_for_offsets(encoding, text: str) -> list[int | None]:
 
 
 def pick_mask_position(word_ids: list[int | None], rng: random.Random) -> int:
-    """Pick a content word to mask: not the first/last word, chosen deterministically per sentence."""
-    candidate_positions = sorted({w for w in word_ids if w is not None})
+    """Pick a single-subword content word to mask, not the first/last word.
+
+    Restricted to words made of exactly one subword token: masking a
+    multi-subword word would require multiple [MASK] positions, and the
+    contract requires every subword of the masked word to be absent from
+    `tokens` -- only achievable cleanly when one [MASK] covers the whole word.
+    """
+    counts: dict[int, int] = {}
+    for w in word_ids:
+        if w is not None:
+            counts[w] = counts.get(w, 0) + 1
+    single_subword_words = sorted(idx for idx, count in counts.items() if count == 1)
+    all_words = sorted(counts)
     # avoid masking the very first or very last word so there's context on both sides
-    if len(candidate_positions) > 2:
-        candidate_positions = candidate_positions[1:-1]
-    return rng.choice(candidate_positions)
+    interior = set(all_words[1:-1]) if len(all_words) > 2 else set(all_words)
+    candidates = [w for w in single_subword_words if w in interior] or single_subword_words or all_words
+    return rng.choice(candidates)
 
 
 def gradient_saliency(model, inputs_embeds, attention_mask, target_id, mask_pos) -> torch.Tensor:
