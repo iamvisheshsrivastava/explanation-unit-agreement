@@ -19,6 +19,7 @@ from __future__ import annotations
 import random
 
 import gradio as gr
+import spaces
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
@@ -57,6 +58,14 @@ def health() -> dict:
     return {"ok": _model is not None}
 
 
+@spaces.GPU
+def _run_attribution(text: str, language: str) -> dict:
+    rng = random.Random()
+    return compute_attributions_for_sentence(
+        text, language, "live", _tokenizer, _model, rng
+    )
+
+
 @app.post("/analyze")
 def analyze(req: AnalyzeRequest) -> dict:
     if req.language not in {"en", "de"}:
@@ -70,11 +79,8 @@ def analyze(req: AnalyzeRequest) -> dict:
     if word_count > MAX_WORDS:
         raise HTTPException(400, f"sentence must have at most {MAX_WORDS} words")
 
-    rng = random.Random()
     try:
-        record = compute_attributions_for_sentence(
-            text, req.language, "live", _tokenizer, _model, rng
-        )
+        record = _run_attribution(text, req.language)
     except StopIteration:
         raise HTTPException(
             400, "could not find a single-subword word to mask in this sentence"
