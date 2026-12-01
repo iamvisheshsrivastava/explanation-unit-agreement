@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
-import type { Level, Method, SentenceIndexEntry } from './types'
+import type { AggregatedSentence, Level, Method, SentenceIndexEntry } from './types'
 import { wordColorIntensities, HighlightedSentence } from './highlight'
 
 const LEVELS: Level[] = ['subword', 'word', 'span']
