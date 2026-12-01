@@ -67,7 +67,12 @@ with gr.Blocks(title="Explanation Unit Agreement -- API") as demo:
     )
 
 demo.queue()
-demo.launch(server_name="0.0.0.0", server_port=7860, prevent_thread_lock=True)
+demo.launch(
+    server_name="0.0.0.0",
+    server_port=7860,
+    prevent_thread_lock=True,
+    ssr_mode=False,
+)
 
 app = demo.app
 
