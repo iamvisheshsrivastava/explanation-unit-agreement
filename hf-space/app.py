@@ -1,11 +1,13 @@
-"""Live inference API for the explanation-unit-agreement study.
+"""Live inference API for the explanation-unit-agreement study, served on a
+Hugging Face Space (Gradio SDK -- Docker Spaces require a billing account,
+so the custom FastAPI routes below are mounted underneath a minimal Gradio
+UI instead; Gradio's own server exposes both).
 
 Lets a visitor type any English or German sentence and see the same three
 attribution methods (gradient saliency, Integrated Gradients, perturbation)
 used in the offline study, computed on the fly at subword / word / span
 level. attribution.py and aggregate.py are copies of src/attribution.py and
-src/aggregate.py from the main repo -- this file only adds an HTTP layer and
-auto-picks a word to mask.
+src/aggregate.py from the main repo.
 
 Uses a lighter multilingual model (DistilBERT) than the offline study
 (mBERT-base). The study's own numbers (results/report/) were computed with
@@ -16,6 +18,7 @@ from __future__ import annotations
 
 import random
 
+import gradio as gr
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
@@ -83,3 +86,20 @@ def analyze(req: AnalyzeRequest) -> dict:
         raise HTTPException(500, str(exc))
 
     return {"record": record, "aggregated": aggregated}
+
+
+with gr.Blocks(title="Explanation Unit Agreement -- API") as demo:
+    gr.Markdown(
+        "# Explanation Unit Agreement -- live inference API\n"
+        "This Space serves the backend for the "
+        "[explanation-unit-agreement](https://explanation-unit-agreement.vercel.app) "
+        "frontend. There is no UI here -- the endpoints are `POST /analyze` "
+        "and `GET /health`."
+    )
+
+app = gr.mount_gradio_app(app, demo, path="/ui")
+
+if __name__ == "__main__":
+    import uvicorn
+
+    uvicorn.run(app, host="0.0.0.0", port=7860)
