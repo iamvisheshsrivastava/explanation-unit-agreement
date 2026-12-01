@@ -1,0 +1,3575 @@
+{
+  "sentence_results": [
+    {
+      "sentence_id": "de_0001",
+      "language": "de",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.7186813186813187,
+      "n_units": 14
+    },
+    {
+      "sentence_id": "de_0001",
+      "language": "de",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.24835164835164836,
+      "n_units": 14
+    },
+    {
+      "sentence_id": "de_0001",
+      "language": "de",
+      "level": "subword",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": -0.01098901098901099,
+      "n_units": 14
+    },
+    {
+      "sentence_id": "de_0001",
+      "language": "de",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.642857142857143,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "de_0001",
+      "language": "de",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.9642857142857145,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "de_0001",
+      "language": "de",
+      "level": "word",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.7142857142857144,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "de_0001",
+      "language": "de",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 1.0,
+      "n_units": 4
+    },
+    {
+      "sentence_id": "de_0001",
+      "language": "de",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 1.0,
+      "n_units": 4
+    },
+    {
+      "sentence_id": "de_0001",
+      "language": "de",
+      "level": "span",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 1.0,
+      "n_units": 4
+    },
+    {
+      "sentence_id": "de_0002",
+      "language": "de",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.7762237762237763,
+      "n_units": 12
+    },
+    {
+      "sentence_id": "de_0002",
+      "language": "de",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.2867132867132868,
+      "n_units": 12
+    },
+    {
+      "sentence_id": "de_0002",
+      "language": "de",
+      "level": "subword",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.11188811188811189,
+      "n_units": 12
+    },
+    {
+      "sentence_id": "de_0002",
+      "language": "de",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.9166666666666666,
+      "n_units": 9
+    },
+    {
+      "sentence_id": "de_0002",
+      "language": "de",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.48333333333333334,
+      "n_units": 9
+    },
+    {
+      "sentence_id": "de_0002",
+      "language": "de",
+      "level": "word",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.38333333333333336,
+      "n_units": 9
+    },
+    {
+      "sentence_id": "de_0002",
+      "language": "de",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 1.0,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "de_0002",
+      "language": "de",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 1.0,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "de_0002",
+      "language": "de",
+      "level": "span",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 1.0,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "de_0003",
+      "language": "de",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.7762237762237763,
+      "n_units": 12
+    },
+    {
+      "sentence_id": "de_0003",
+      "language": "de",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.4055944055944056,
+      "n_units": 12
+    },
+    {
+      "sentence_id": "de_0003",
+      "language": "de",
+      "level": "subword",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.2797202797202798,
+      "n_units": 12
+    },
+    {
+      "sentence_id": "de_0003",
+      "language": "de",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.880952380952381,
+      "n_units": 8
+    },
+    {
+      "sentence_id": "de_0003",
+      "language": "de",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.14285714285714288,
+      "n_units": 8
+    },
+    {
+      "sentence_id": "de_0003",
+      "language": "de",
+      "level": "word",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.14285714285714288,
+      "n_units": 8
+    },
+    {
+      "sentence_id": "de_0003",
+      "language": "de",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": -0.9999999999999999,
+      "n_units": 2
+    },
+    {
+      "sentence_id": "de_0003",
+      "language": "de",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.9999999999999999,
+      "n_units": 2
+    },
+    {
+      "sentence_id": "de_0003",
+      "language": "de",
+      "level": "span",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": -0.9999999999999999,
+      "n_units": 2
+    },
+    {
+      "sentence_id": "de_0004",
+      "language": "de",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.9032967032967033,
+      "n_units": 14
+    },
+    {
+      "sentence_id": "de_0004",
+      "language": "de",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.4681318681318682,
+      "n_units": 14
+    },
+    {
+      "sentence_id": "de_0004",
+      "language": "de",
+      "level": "subword",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.5648351648351648,
+      "n_units": 14
+    },
+    {
+      "sentence_id": "de_0004",
+      "language": "de",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.9285714285714288,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "de_0004",
+      "language": "de",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": -0.03571428571428572,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "de_0004",
+      "language": "de",
+      "level": "word",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": -0.07142857142857144,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "de_0004",
+      "language": "de",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 1.0,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "de_0004",
+      "language": "de",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.5,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "de_0004",
+      "language": "de",
+      "level": "span",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.5,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "de_0005",
+      "language": "de",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.9164835164835166,
+      "n_units": 14
+    },
+    {
+      "sentence_id": "de_0005",
+      "language": "de",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": -0.11208791208791209,
+      "n_units": 14
+    },
+    {
+      "sentence_id": "de_0005",
+      "language": "de",
+      "level": "subword",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.01098901098901099,
+      "n_units": 14
+    },
+    {
+      "sentence_id": "de_0005",
+      "language": "de",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.8499999999999999,
+      "n_units": 9
+    },
+    {
+      "sentence_id": "de_0005",
+      "language": "de",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": -0.7,
+      "n_units": 9
+    },
+    {
+      "sentence_id": "de_0005",
+      "language": "de",
+      "level": "word",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": -0.7,
+      "n_units": 9
+    },
+    {
+      "sentence_id": "de_0005",
+      "language": "de",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 1.0,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "de_0005",
+      "language": "de",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.5,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "de_0005",
+      "language": "de",
+      "level": "span",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.5,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "de_0006",
+      "language": "de",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.9300699300699302,
+      "n_units": 12
+    },
+    {
+      "sentence_id": "de_0006",
+      "language": "de",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.06293706293706294,
+      "n_units": 12
+    },
+    {
+      "sentence_id": "de_0006",
+      "language": "de",
+      "level": "subword",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.2447552447552448,
+      "n_units": 12
+    },
+    {
+      "sentence_id": "de_0006",
+      "language": "de",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 1.0,
+      "n_units": 6
+    },
+    {
+      "sentence_id": "de_0006",
+      "language": "de",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.3714285714285715,
+      "n_units": 6
+    },
+    {
+      "sentence_id": "de_0006",
+      "language": "de",
+      "level": "word",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.3714285714285715,
+      "n_units": 6
+    },
+    {
+      "sentence_id": "de_0006",
+      "language": "de",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": null,
+      "n_units": 1
+    },
+    {
+      "sentence_id": "de_0006",
+      "language": "de",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": null,
+      "n_units": 1
+    },
+    {
+      "sentence_id": "de_0006",
+      "language": "de",
+      "level": "span",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": null,
+      "n_units": 1
+    },
+    {
+      "sentence_id": "de_0007",
+      "language": "de",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.7272727272727273,
+      "n_units": 11
+    },
+    {
+      "sentence_id": "de_0007",
+      "language": "de",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.5363636363636364,
+      "n_units": 11
+    },
+    {
+      "sentence_id": "de_0007",
+      "language": "de",
+      "level": "subword",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.46363636363636374,
+      "n_units": 11
+    },
+    {
+      "sentence_id": "de_0007",
+      "language": "de",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.7500000000000002,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "de_0007",
+      "language": "de",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.3214285714285715,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "de_0007",
+      "language": "de",
+      "level": "word",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": -0.07142857142857144,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "de_0007",
+      "language": "de",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.9999999999999999,
+      "n_units": 2
+    },
+    {
+      "sentence_id": "de_0007",
+      "language": "de",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.9999999999999999,
+      "n_units": 2
+    },
+    {
+      "sentence_id": "de_0007",
+      "language": "de",
+      "level": "span",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.9999999999999999,
+      "n_units": 2
+    },
+    {
+      "sentence_id": "de_0008",
+      "language": "de",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.7818181818181819,
+      "n_units": 11
+    },
+    {
+      "sentence_id": "de_0008",
+      "language": "de",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.48181818181818187,
+      "n_units": 11
+    },
+    {
+      "sentence_id": "de_0008",
+      "language": "de",
+      "level": "subword",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.790909090909091,
+      "n_units": 11
+    },
+    {
+      "sentence_id": "de_0008",
+      "language": "de",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.9642857142857145,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "de_0008",
+      "language": "de",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.6071428571428572,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "de_0008",
+      "language": "de",
+      "level": "word",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.7142857142857144,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "de_0008",
+      "language": "de",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.7999999999999999,
+      "n_units": 4
+    },
+    {
+      "sentence_id": "de_0008",
+      "language": "de",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.39999999999999997,
+      "n_units": 4
+    },
+    {
+      "sentence_id": "de_0008",
+      "language": "de",
+      "level": "span",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.7999999999999999,
+      "n_units": 4
+    },
+    {
+      "sentence_id": "de_0009",
+      "language": "de",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.945054945054945,
+      "n_units": 13
+    },
+    {
+      "sentence_id": "de_0009",
+      "language": "de",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.23076923076923078,
+      "n_units": 13
+    },
+    {
+      "sentence_id": "de_0009",
+      "language": "de",
+      "level": "subword",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.010989010989010988,
+      "n_units": 13
+    },
+    {
+      "sentence_id": "de_0009",
+      "language": "de",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 1.0,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "de_0009",
+      "language": "de",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.642857142857143,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "de_0009",
+      "language": "de",
+      "level": "word",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.642857142857143,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "de_0009",
+      "language": "de",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 1.0,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "de_0009",
+      "language": "de",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.5,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "de_0009",
+      "language": "de",
+      "level": "span",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.5,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "de_0010",
+      "language": "de",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.7488721804511278,
+      "n_units": 20
+    },
+    {
+      "sentence_id": "de_0010",
+      "language": "de",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.41804511278195483,
+      "n_units": 20
+    },
+    {
+      "sentence_id": "de_0010",
+      "language": "de",
+      "level": "subword",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.42556390977443603,
+      "n_units": 20
+    },
+    {
+      "sentence_id": "de_0010",
+      "language": "de",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.5428571428571429,
+      "n_units": 6
+    },
+    {
+      "sentence_id": "de_0010",
+      "language": "de",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.7714285714285715,
+      "n_units": 6
+    },
+    {
+      "sentence_id": "de_0010",
+      "language": "de",
+      "level": "word",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.2,
+      "n_units": 6
+    },
+    {
+      "sentence_id": "de_0010",
+      "language": "de",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 1.0,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "de_0010",
+      "language": "de",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.5,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "de_0010",
+      "language": "de",
+      "level": "span",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.5,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "de_0011",
+      "language": "de",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.8303030303030302,
+      "n_units": 10
+    },
+    {
+      "sentence_id": "de_0011",
+      "language": "de",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.4666666666666666,
+      "n_units": 10
+    },
+    {
+      "sentence_id": "de_0011",
+      "language": "de",
+      "level": "subword",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.6606060606060605,
+      "n_units": 10
+    },
+    {
+      "sentence_id": "de_0011",
+      "language": "de",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.7380952380952381,
+      "n_units": 8
+    },
+    {
+      "sentence_id": "de_0011",
+      "language": "de",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.4523809523809524,
+      "n_units": 8
+    },
+    {
+      "sentence_id": "de_0011",
+      "language": "de",
+      "level": "word",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.6666666666666669,
+      "n_units": 8
+    },
+    {
+      "sentence_id": "de_0011",
+      "language": "de",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.5,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "de_0011",
+      "language": "de",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 1.0,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "de_0011",
+      "language": "de",
+      "level": "span",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.5,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "de_0012",
+      "language": "de",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.9090909090909092,
+      "n_units": 12
+    },
+    {
+      "sentence_id": "de_0012",
+      "language": "de",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.6573426573426573,
+      "n_units": 12
+    },
+    {
+      "sentence_id": "de_0012",
+      "language": "de",
+      "level": "subword",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.4545454545454546,
+      "n_units": 12
+    },
+    {
+      "sentence_id": "de_0012",
+      "language": "de",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.942857142857143,
+      "n_units": 6
+    },
+    {
+      "sentence_id": "de_0012",
+      "language": "de",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.5428571428571429,
+      "n_units": 6
+    },
+    {
+      "sentence_id": "de_0012",
+      "language": "de",
+      "level": "word",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.2571428571428572,
+      "n_units": 6
+    },
+    {
+      "sentence_id": "de_0012",
+      "language": "de",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 1.0,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "de_0012",
+      "language": "de",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 1.0,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "de_0012",
+      "language": "de",
+      "level": "span",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 1.0,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "de_0013",
+      "language": "de",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.5560439560439561,
+      "n_units": 14
+    },
+    {
+      "sentence_id": "de_0013",
+      "language": "de",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.1076923076923077,
+      "n_units": 14
+    },
+    {
+      "sentence_id": "de_0013",
+      "language": "de",
+      "level": "subword",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.2967032967032967,
+      "n_units": 14
+    },
+    {
+      "sentence_id": "de_0013",
+      "language": "de",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.7999999999999999,
+      "n_units": 9
+    },
+    {
+      "sentence_id": "de_0013",
+      "language": "de",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.6833333333333333,
+      "n_units": 9
+    },
+    {
+      "sentence_id": "de_0013",
+      "language": "de",
+      "level": "word",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.6833333333333333,
+      "n_units": 9
+    },
+    {
+      "sentence_id": "de_0013",
+      "language": "de",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.9999999999999999,
+      "n_units": 2
+    },
+    {
+      "sentence_id": "de_0013",
+      "language": "de",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.9999999999999999,
+      "n_units": 2
+    },
+    {
+      "sentence_id": "de_0013",
+      "language": "de",
+      "level": "span",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.9999999999999999,
+      "n_units": 2
+    },
+    {
+      "sentence_id": "de_0014",
+      "language": "de",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.9545454545454546,
+      "n_units": 11
+    },
+    {
+      "sentence_id": "de_0014",
+      "language": "de",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.20909090909090913,
+      "n_units": 11
+    },
+    {
+      "sentence_id": "de_0014",
+      "language": "de",
+      "level": "subword",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.18181818181818182,
+      "n_units": 11
+    },
+    {
+      "sentence_id": "de_0014",
+      "language": "de",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.9999999999999999,
+      "n_units": 5
+    },
+    {
+      "sentence_id": "de_0014",
+      "language": "de",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": -0.09999999999999999,
+      "n_units": 5
+    },
+    {
+      "sentence_id": "de_0014",
+      "language": "de",
+      "level": "word",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": -0.09999999999999999,
+      "n_units": 5
+    },
+    {
+      "sentence_id": "de_0014",
+      "language": "de",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.9999999999999999,
+      "n_units": 2
+    },
+    {
+      "sentence_id": "de_0014",
+      "language": "de",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.9999999999999999,
+      "n_units": 2
+    },
+    {
+      "sentence_id": "de_0014",
+      "language": "de",
+      "level": "span",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.9999999999999999,
+      "n_units": 2
+    },
+    {
+      "sentence_id": "de_0015",
+      "language": "de",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.9441176470588234,
+      "n_units": 16
+    },
+    {
+      "sentence_id": "de_0015",
+      "language": "de",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.19117647058823528,
+      "n_units": 16
+    },
+    {
+      "sentence_id": "de_0015",
+      "language": "de",
+      "level": "subword",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.19999999999999998,
+      "n_units": 16
+    },
+    {
+      "sentence_id": "de_0015",
+      "language": "de",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.9833333333333333,
+      "n_units": 9
+    },
+    {
+      "sentence_id": "de_0015",
+      "language": "de",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.31666666666666665,
+      "n_units": 9
+    },
+    {
+      "sentence_id": "de_0015",
+      "language": "de",
+      "level": "word",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.26666666666666666,
+      "n_units": 9
+    },
+    {
+      "sentence_id": "de_0015",
+      "language": "de",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.5,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "de_0015",
+      "language": "de",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 1.0,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "de_0015",
+      "language": "de",
+      "level": "span",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.5,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "de_0016",
+      "language": "de",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.9285714285714288,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "de_0016",
+      "language": "de",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.14285714285714288,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "de_0016",
+      "language": "de",
+      "level": "subword",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.14285714285714288,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "de_0016",
+      "language": "de",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.9999999999999999,
+      "n_units": 5
+    },
+    {
+      "sentence_id": "de_0016",
+      "language": "de",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.09999999999999999,
+      "n_units": 5
+    },
+    {
+      "sentence_id": "de_0016",
+      "language": "de",
+      "level": "word",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.09999999999999999,
+      "n_units": 5
+    },
+    {
+      "sentence_id": "de_0016",
+      "language": "de",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.9999999999999999,
+      "n_units": 2
+    },
+    {
+      "sentence_id": "de_0016",
+      "language": "de",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.9999999999999999,
+      "n_units": 2
+    },
+    {
+      "sentence_id": "de_0016",
+      "language": "de",
+      "level": "span",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.9999999999999999,
+      "n_units": 2
+    },
+    {
+      "sentence_id": "de_0017",
+      "language": "de",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.7214285714285712,
+      "n_units": 15
+    },
+    {
+      "sentence_id": "de_0017",
+      "language": "de",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.175,
+      "n_units": 15
+    },
+    {
+      "sentence_id": "de_0017",
+      "language": "de",
+      "level": "subword",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.08928571428571427,
+      "n_units": 15
+    },
+    {
+      "sentence_id": "de_0017",
+      "language": "de",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.642857142857143,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "de_0017",
+      "language": "de",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.28571428571428575,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "de_0017",
+      "language": "de",
+      "level": "word",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": -0.21428571428571433,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "de_0017",
+      "language": "de",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 1.0,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "de_0017",
+      "language": "de",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 1.0,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "de_0017",
+      "language": "de",
+      "level": "span",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 1.0,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "de_0018",
+      "language": "de",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.9393939393939393,
+      "n_units": 10
+    },
+    {
+      "sentence_id": "de_0018",
+      "language": "de",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.17575757575757575,
+      "n_units": 10
+    },
+    {
+      "sentence_id": "de_0018",
+      "language": "de",
+      "level": "subword",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.3939393939393939,
+      "n_units": 10
+    },
+    {
+      "sentence_id": "de_0018",
+      "language": "de",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.8857142857142858,
+      "n_units": 6
+    },
+    {
+      "sentence_id": "de_0018",
+      "language": "de",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.942857142857143,
+      "n_units": 6
+    },
+    {
+      "sentence_id": "de_0018",
+      "language": "de",
+      "level": "word",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.942857142857143,
+      "n_units": 6
+    },
+    {
+      "sentence_id": "de_0018",
+      "language": "de",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.9999999999999999,
+      "n_units": 2
+    },
+    {
+      "sentence_id": "de_0018",
+      "language": "de",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.9999999999999999,
+      "n_units": 2
+    },
+    {
+      "sentence_id": "de_0018",
+      "language": "de",
+      "level": "span",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.9999999999999999,
+      "n_units": 2
+    },
+    {
+      "sentence_id": "de_0019",
+      "language": "de",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.9272727272727272,
+      "n_units": 10
+    },
+    {
+      "sentence_id": "de_0019",
+      "language": "de",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.16363636363636364,
+      "n_units": 10
+    },
+    {
+      "sentence_id": "de_0019",
+      "language": "de",
+      "level": "subword",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.11515151515151514,
+      "n_units": 10
+    },
+    {
+      "sentence_id": "de_0019",
+      "language": "de",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 1.0,
+      "n_units": 6
+    },
+    {
+      "sentence_id": "de_0019",
+      "language": "de",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.48571428571428577,
+      "n_units": 6
+    },
+    {
+      "sentence_id": "de_0019",
+      "language": "de",
+      "level": "word",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.48571428571428577,
+      "n_units": 6
+    },
+    {
+      "sentence_id": "de_0019",
+      "language": "de",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.9999999999999999,
+      "n_units": 2
+    },
+    {
+      "sentence_id": "de_0019",
+      "language": "de",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.9999999999999999,
+      "n_units": 2
+    },
+    {
+      "sentence_id": "de_0019",
+      "language": "de",
+      "level": "span",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.9999999999999999,
+      "n_units": 2
+    },
+    {
+      "sentence_id": "de_0020",
+      "language": "de",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.9761904761904763,
+      "n_units": 8
+    },
+    {
+      "sentence_id": "de_0020",
+      "language": "de",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.3571428571428572,
+      "n_units": 8
+    },
+    {
+      "sentence_id": "de_0020",
+      "language": "de",
+      "level": "subword",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.4761904761904762,
+      "n_units": 8
+    },
+    {
+      "sentence_id": "de_0020",
+      "language": "de",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.9285714285714288,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "de_0020",
+      "language": "de",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.10714285714285716,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "de_0020",
+      "language": "de",
+      "level": "word",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.10714285714285716,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "de_0020",
+      "language": "de",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 1.0,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "de_0020",
+      "language": "de",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 1.0,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "de_0020",
+      "language": "de",
+      "level": "span",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 1.0,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "en_0001",
+      "language": "en",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.8181818181818182,
+      "n_units": 10
+    },
+    {
+      "sentence_id": "en_0001",
+      "language": "en",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.10303030303030303,
+      "n_units": 10
+    },
+    {
+      "sentence_id": "en_0001",
+      "language": "en",
+      "level": "subword",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.3939393939393939,
+      "n_units": 10
+    },
+    {
+      "sentence_id": "en_0001",
+      "language": "en",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.7142857142857144,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "en_0001",
+      "language": "en",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.03571428571428572,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "en_0001",
+      "language": "en",
+      "level": "word",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.42857142857142866,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "en_0001",
+      "language": "en",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 1.0,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "en_0001",
+      "language": "en",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 1.0,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "en_0001",
+      "language": "en",
+      "level": "span",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 1.0,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "en_0002",
+      "language": "en",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.8499999999999999,
+      "n_units": 9
+    },
+    {
+      "sentence_id": "en_0002",
+      "language": "en",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": -0.08333333333333334,
+      "n_units": 9
+    },
+    {
+      "sentence_id": "en_0002",
+      "language": "en",
+      "level": "subword",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.08333333333333334,
+      "n_units": 9
+    },
+    {
+      "sentence_id": "en_0002",
+      "language": "en",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.8571428571428572,
+      "n_units": 8
+    },
+    {
+      "sentence_id": "en_0002",
+      "language": "en",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.1666666666666667,
+      "n_units": 8
+    },
+    {
+      "sentence_id": "en_0002",
+      "language": "en",
+      "level": "word",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.19047619047619052,
+      "n_units": 8
+    },
+    {
+      "sentence_id": "en_0002",
+      "language": "en",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.9999999999999999,
+      "n_units": 2
+    },
+    {
+      "sentence_id": "en_0002",
+      "language": "en",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.9999999999999999,
+      "n_units": 2
+    },
+    {
+      "sentence_id": "en_0002",
+      "language": "en",
+      "level": "span",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.9999999999999999,
+      "n_units": 2
+    },
+    {
+      "sentence_id": "en_0003",
+      "language": "en",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.9523809523809524,
+      "n_units": 8
+    },
+    {
+      "sentence_id": "en_0003",
+      "language": "en",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.261904761904762,
+      "n_units": 8
+    },
+    {
+      "sentence_id": "en_0003",
+      "language": "en",
+      "level": "subword",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.261904761904762,
+      "n_units": 8
+    },
+    {
+      "sentence_id": "en_0003",
+      "language": "en",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.9642857142857145,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "en_0003",
+      "language": "en",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.42857142857142866,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "en_0003",
+      "language": "en",
+      "level": "word",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.3571428571428572,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "en_0003",
+      "language": "en",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 1.0,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "en_0003",
+      "language": "en",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.5,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "en_0003",
+      "language": "en",
+      "level": "span",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.5,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "en_0004",
+      "language": "en",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.8571428571428572,
+      "n_units": 8
+    },
+    {
+      "sentence_id": "en_0004",
+      "language": "en",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.3333333333333334,
+      "n_units": 8
+    },
+    {
+      "sentence_id": "en_0004",
+      "language": "en",
+      "level": "subword",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.5000000000000001,
+      "n_units": 8
+    },
+    {
+      "sentence_id": "en_0004",
+      "language": "en",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.9285714285714288,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "en_0004",
+      "language": "en",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.7500000000000002,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "en_0004",
+      "language": "en",
+      "level": "word",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.7500000000000002,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "en_0004",
+      "language": "en",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 1.0,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "en_0004",
+      "language": "en",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 1.0,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "en_0004",
+      "language": "en",
+      "level": "span",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 1.0,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "en_0005",
+      "language": "en",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.9500000000000001,
+      "n_units": 9
+    },
+    {
+      "sentence_id": "en_0005",
+      "language": "en",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.25,
+      "n_units": 9
+    },
+    {
+      "sentence_id": "en_0005",
+      "language": "en",
+      "level": "subword",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.19999999999999998,
+      "n_units": 9
+    },
+    {
+      "sentence_id": "en_0005",
+      "language": "en",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.9047619047619048,
+      "n_units": 8
+    },
+    {
+      "sentence_id": "en_0005",
+      "language": "en",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.4523809523809524,
+      "n_units": 8
+    },
+    {
+      "sentence_id": "en_0005",
+      "language": "en",
+      "level": "word",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.3333333333333334,
+      "n_units": 8
+    },
+    {
+      "sentence_id": "en_0005",
+      "language": "en",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 1.0,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "en_0005",
+      "language": "en",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 1.0,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "en_0005",
+      "language": "en",
+      "level": "span",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 1.0,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "en_0006",
+      "language": "en",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.9363636363636365,
+      "n_units": 11
+    },
+    {
+      "sentence_id": "en_0006",
+      "language": "en",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.3454545454545455,
+      "n_units": 11
+    },
+    {
+      "sentence_id": "en_0006",
+      "language": "en",
+      "level": "subword",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.26363636363636367,
+      "n_units": 11
+    },
+    {
+      "sentence_id": "en_0006",
+      "language": "en",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.9761904761904763,
+      "n_units": 8
+    },
+    {
+      "sentence_id": "en_0006",
+      "language": "en",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.2142857142857143,
+      "n_units": 8
+    },
+    {
+      "sentence_id": "en_0006",
+      "language": "en",
+      "level": "word",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.14285714285714288,
+      "n_units": 8
+    },
+    {
+      "sentence_id": "en_0006",
+      "language": "en",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": -0.9999999999999999,
+      "n_units": 2
+    },
+    {
+      "sentence_id": "en_0006",
+      "language": "en",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.9999999999999999,
+      "n_units": 2
+    },
+    {
+      "sentence_id": "en_0006",
+      "language": "en",
+      "level": "span",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": -0.9999999999999999,
+      "n_units": 2
+    },
+    {
+      "sentence_id": "en_0007",
+      "language": "en",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.8833333333333333,
+      "n_units": 9
+    },
+    {
+      "sentence_id": "en_0007",
+      "language": "en",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.5666666666666667,
+      "n_units": 9
+    },
+    {
+      "sentence_id": "en_0007",
+      "language": "en",
+      "level": "subword",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.5333333333333333,
+      "n_units": 9
+    },
+    {
+      "sentence_id": "en_0007",
+      "language": "en",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.8571428571428573,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "en_0007",
+      "language": "en",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.7500000000000002,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "en_0007",
+      "language": "en",
+      "level": "word",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.7142857142857144,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "en_0007",
+      "language": "en",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 1.0,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "en_0007",
+      "language": "en",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 1.0,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "en_0007",
+      "language": "en",
+      "level": "span",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 1.0,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "en_0008",
+      "language": "en",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.8095238095238096,
+      "n_units": 8
+    },
+    {
+      "sentence_id": "en_0008",
+      "language": "en",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.19047619047619052,
+      "n_units": 8
+    },
+    {
+      "sentence_id": "en_0008",
+      "language": "en",
+      "level": "subword",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.4761904761904762,
+      "n_units": 8
+    },
+    {
+      "sentence_id": "en_0008",
+      "language": "en",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.8928571428571429,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "en_0008",
+      "language": "en",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.4642857142857144,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "en_0008",
+      "language": "en",
+      "level": "word",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.6071428571428572,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "en_0008",
+      "language": "en",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 1.0,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "en_0008",
+      "language": "en",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.5,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "en_0008",
+      "language": "en",
+      "level": "span",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.5,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "en_0009",
+      "language": "en",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.9166666666666666,
+      "n_units": 9
+    },
+    {
+      "sentence_id": "en_0009",
+      "language": "en",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.6,
+      "n_units": 9
+    },
+    {
+      "sentence_id": "en_0009",
+      "language": "en",
+      "level": "subword",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.6666666666666667,
+      "n_units": 9
+    },
+    {
+      "sentence_id": "en_0009",
+      "language": "en",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.880952380952381,
+      "n_units": 8
+    },
+    {
+      "sentence_id": "en_0009",
+      "language": "en",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.523809523809524,
+      "n_units": 8
+    },
+    {
+      "sentence_id": "en_0009",
+      "language": "en",
+      "level": "word",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.6428571428571429,
+      "n_units": 8
+    },
+    {
+      "sentence_id": "en_0009",
+      "language": "en",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.9999999999999999,
+      "n_units": 2
+    },
+    {
+      "sentence_id": "en_0009",
+      "language": "en",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.9999999999999999,
+      "n_units": 2
+    },
+    {
+      "sentence_id": "en_0009",
+      "language": "en",
+      "level": "span",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.9999999999999999,
+      "n_units": 2
+    },
+    {
+      "sentence_id": "en_0010",
+      "language": "en",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.9166666666666666,
+      "n_units": 9
+    },
+    {
+      "sentence_id": "en_0010",
+      "language": "en",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": -0.15,
+      "n_units": 9
+    },
+    {
+      "sentence_id": "en_0010",
+      "language": "en",
+      "level": "subword",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": -0.16666666666666669,
+      "n_units": 9
+    },
+    {
+      "sentence_id": "en_0010",
+      "language": "en",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.8857142857142858,
+      "n_units": 6
+    },
+    {
+      "sentence_id": "en_0010",
+      "language": "en",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.6,
+      "n_units": 6
+    },
+    {
+      "sentence_id": "en_0010",
+      "language": "en",
+      "level": "word",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.6,
+      "n_units": 6
+    },
+    {
+      "sentence_id": "en_0010",
+      "language": "en",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 1.0,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "en_0010",
+      "language": "en",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 1.0,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "en_0010",
+      "language": "en",
+      "level": "span",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 1.0,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "en_0011",
+      "language": "en",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.9,
+      "n_units": 9
+    },
+    {
+      "sentence_id": "en_0011",
+      "language": "en",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.15,
+      "n_units": 9
+    },
+    {
+      "sentence_id": "en_0011",
+      "language": "en",
+      "level": "subword",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.25,
+      "n_units": 9
+    },
+    {
+      "sentence_id": "en_0011",
+      "language": "en",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.9285714285714287,
+      "n_units": 8
+    },
+    {
+      "sentence_id": "en_0011",
+      "language": "en",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": -0.023809523809523815,
+      "n_units": 8
+    },
+    {
+      "sentence_id": "en_0011",
+      "language": "en",
+      "level": "word",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.14285714285714288,
+      "n_units": 8
+    },
+    {
+      "sentence_id": "en_0011",
+      "language": "en",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 1.0,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "en_0011",
+      "language": "en",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 1.0,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "en_0011",
+      "language": "en",
+      "level": "span",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 1.0,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "en_0012",
+      "language": "en",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.9642857142857145,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "en_0012",
+      "language": "en",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.10714285714285716,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "en_0012",
+      "language": "en",
+      "level": "subword",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.07142857142857144,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "en_0012",
+      "language": "en",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.942857142857143,
+      "n_units": 6
+    },
+    {
+      "sentence_id": "en_0012",
+      "language": "en",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.3714285714285715,
+      "n_units": 6
+    },
+    {
+      "sentence_id": "en_0012",
+      "language": "en",
+      "level": "word",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.3142857142857143,
+      "n_units": 6
+    },
+    {
+      "sentence_id": "en_0012",
+      "language": "en",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 1.0,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "en_0012",
+      "language": "en",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.5,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "en_0012",
+      "language": "en",
+      "level": "span",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.5,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "en_0013",
+      "language": "en",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.8241758241758241,
+      "n_units": 13
+    },
+    {
+      "sentence_id": "en_0013",
+      "language": "en",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": -0.03846153846153846,
+      "n_units": 13
+    },
+    {
+      "sentence_id": "en_0013",
+      "language": "en",
+      "level": "subword",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": -0.03296703296703297,
+      "n_units": 13
+    },
+    {
+      "sentence_id": "en_0013",
+      "language": "en",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.9166666666666666,
+      "n_units": 9
+    },
+    {
+      "sentence_id": "en_0013",
+      "language": "en",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.8666666666666667,
+      "n_units": 9
+    },
+    {
+      "sentence_id": "en_0013",
+      "language": "en",
+      "level": "word",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.8166666666666667,
+      "n_units": 9
+    },
+    {
+      "sentence_id": "en_0013",
+      "language": "en",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.9999999999999999,
+      "n_units": 2
+    },
+    {
+      "sentence_id": "en_0013",
+      "language": "en",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.9999999999999999,
+      "n_units": 2
+    },
+    {
+      "sentence_id": "en_0013",
+      "language": "en",
+      "level": "span",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.9999999999999999,
+      "n_units": 2
+    },
+    {
+      "sentence_id": "en_0014",
+      "language": "en",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.9285714285714288,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "en_0014",
+      "language": "en",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.3571428571428572,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "en_0014",
+      "language": "en",
+      "level": "subword",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.5714285714285715,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "en_0014",
+      "language": "en",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.942857142857143,
+      "n_units": 6
+    },
+    {
+      "sentence_id": "en_0014",
+      "language": "en",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.48571428571428577,
+      "n_units": 6
+    },
+    {
+      "sentence_id": "en_0014",
+      "language": "en",
+      "level": "word",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.6,
+      "n_units": 6
+    },
+    {
+      "sentence_id": "en_0014",
+      "language": "en",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 1.0,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "en_0014",
+      "language": "en",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 1.0,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "en_0014",
+      "language": "en",
+      "level": "span",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 1.0,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "en_0015",
+      "language": "en",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.6242424242424242,
+      "n_units": 10
+    },
+    {
+      "sentence_id": "en_0015",
+      "language": "en",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.5272727272727272,
+      "n_units": 10
+    },
+    {
+      "sentence_id": "en_0015",
+      "language": "en",
+      "level": "subword",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.309090909090909,
+      "n_units": 10
+    },
+    {
+      "sentence_id": "en_0015",
+      "language": "en",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.8095238095238096,
+      "n_units": 8
+    },
+    {
+      "sentence_id": "en_0015",
+      "language": "en",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.6428571428571429,
+      "n_units": 8
+    },
+    {
+      "sentence_id": "en_0015",
+      "language": "en",
+      "level": "word",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.261904761904762,
+      "n_units": 8
+    },
+    {
+      "sentence_id": "en_0015",
+      "language": "en",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 1.0,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "en_0015",
+      "language": "en",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 1.0,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "en_0015",
+      "language": "en",
+      "level": "span",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 1.0,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "en_0016",
+      "language": "en",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.8571428571428573,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "en_0016",
+      "language": "en",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.8214285714285715,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "en_0016",
+      "language": "en",
+      "level": "subword",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.642857142857143,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "en_0016",
+      "language": "en",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.7714285714285715,
+      "n_units": 6
+    },
+    {
+      "sentence_id": "en_0016",
+      "language": "en",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.6,
+      "n_units": 6
+    },
+    {
+      "sentence_id": "en_0016",
+      "language": "en",
+      "level": "word",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.5428571428571429,
+      "n_units": 6
+    },
+    {
+      "sentence_id": "en_0016",
+      "language": "en",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.9999999999999999,
+      "n_units": 2
+    },
+    {
+      "sentence_id": "en_0016",
+      "language": "en",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.9999999999999999,
+      "n_units": 2
+    },
+    {
+      "sentence_id": "en_0016",
+      "language": "en",
+      "level": "span",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.9999999999999999,
+      "n_units": 2
+    },
+    {
+      "sentence_id": "en_0017",
+      "language": "en",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.7482517482517484,
+      "n_units": 12
+    },
+    {
+      "sentence_id": "en_0017",
+      "language": "en",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": -0.4125874125874127,
+      "n_units": 12
+    },
+    {
+      "sentence_id": "en_0017",
+      "language": "en",
+      "level": "subword",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": -0.43356643356643365,
+      "n_units": 12
+    },
+    {
+      "sentence_id": "en_0017",
+      "language": "en",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.7857142857142858,
+      "n_units": 8
+    },
+    {
+      "sentence_id": "en_0017",
+      "language": "en",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.5000000000000001,
+      "n_units": 8
+    },
+    {
+      "sentence_id": "en_0017",
+      "language": "en",
+      "level": "word",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.4285714285714286,
+      "n_units": 8
+    },
+    {
+      "sentence_id": "en_0017",
+      "language": "en",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 1.0,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "en_0017",
+      "language": "en",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.5,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "en_0017",
+      "language": "en",
+      "level": "span",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.5,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "en_0018",
+      "language": "en",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.9047619047619048,
+      "n_units": 8
+    },
+    {
+      "sentence_id": "en_0018",
+      "language": "en",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.19047619047619052,
+      "n_units": 8
+    },
+    {
+      "sentence_id": "en_0018",
+      "language": "en",
+      "level": "subword",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.4761904761904762,
+      "n_units": 8
+    },
+    {
+      "sentence_id": "en_0018",
+      "language": "en",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.8928571428571429,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "en_0018",
+      "language": "en",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.28571428571428575,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "en_0018",
+      "language": "en",
+      "level": "word",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.5714285714285715,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "en_0018",
+      "language": "en",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 1.0,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "en_0018",
+      "language": "en",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 1.0,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "en_0018",
+      "language": "en",
+      "level": "span",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 1.0,
+      "n_units": 3
+    },
+    {
+      "sentence_id": "en_0019",
+      "language": "en",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.8909090909090909,
+      "n_units": 10
+    },
+    {
+      "sentence_id": "en_0019",
+      "language": "en",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.2121212121212121,
+      "n_units": 10
+    },
+    {
+      "sentence_id": "en_0019",
+      "language": "en",
+      "level": "subword",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.41818181818181815,
+      "n_units": 10
+    },
+    {
+      "sentence_id": "en_0019",
+      "language": "en",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.8095238095238096,
+      "n_units": 8
+    },
+    {
+      "sentence_id": "en_0019",
+      "language": "en",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.6190476190476191,
+      "n_units": 8
+    },
+    {
+      "sentence_id": "en_0019",
+      "language": "en",
+      "level": "word",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.7619047619047621,
+      "n_units": 8
+    },
+    {
+      "sentence_id": "en_0019",
+      "language": "en",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.9999999999999999,
+      "n_units": 2
+    },
+    {
+      "sentence_id": "en_0019",
+      "language": "en",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.9999999999999999,
+      "n_units": 2
+    },
+    {
+      "sentence_id": "en_0019",
+      "language": "en",
+      "level": "span",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.9999999999999999,
+      "n_units": 2
+    },
+    {
+      "sentence_id": "en_0020",
+      "language": "en",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.9047619047619048,
+      "n_units": 8
+    },
+    {
+      "sentence_id": "en_0020",
+      "language": "en",
+      "level": "subword",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.4523809523809524,
+      "n_units": 8
+    },
+    {
+      "sentence_id": "en_0020",
+      "language": "en",
+      "level": "subword",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.261904761904762,
+      "n_units": 8
+    },
+    {
+      "sentence_id": "en_0020",
+      "language": "en",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 0.9285714285714288,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "en_0020",
+      "language": "en",
+      "level": "word",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.25,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "en_0020",
+      "language": "en",
+      "level": "word",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.07142857142857144,
+      "n_units": 7
+    },
+    {
+      "sentence_id": "en_0020",
+      "language": "en",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "integrated_gradients",
+      "rho": 1.0,
+      "n_units": 4
+    },
+    {
+      "sentence_id": "en_0020",
+      "language": "en",
+      "level": "span",
+      "method_a": "gradient_saliency",
+      "method_b": "perturbation",
+      "rho": 0.7999999999999999,
+      "n_units": 4
+    },
+    {
+      "sentence_id": "en_0020",
+      "language": "en",
+      "level": "span",
+      "method_a": "integrated_gradients",
+      "method_b": "perturbation",
+      "rho": 0.7999999999999999,
+      "n_units": 4
+    }
+  ],
+  "summary": {
+    "by_pair": [
+      {
+        "language": "de",
+        "level": "span",
+        "method_a": "gradient_saliency",
+        "method_b": "integrated_gradients",
+        "mean": 0.8315789473684211,
+        "ci_low": 0.5842105263157894,
+        "ci_high": 0.9894736842105264,
+        "n_valid": 19,
+        "n_total": 20
+      },
+      {
+        "language": "de",
+        "level": "span",
+        "method_a": "gradient_saliency",
+        "method_b": "perturbation",
+        "mean": 0.863157894736842,
+        "ci_low": 0.7578947368421053,
+        "ci_high": 0.9478947368421023,
+        "n_valid": 19,
+        "n_total": 20
+      },
+      {
+        "language": "de",
+        "level": "span",
+        "method_a": "integrated_gradients",
+        "method_b": "perturbation",
+        "mean": 0.7263157894736842,
+        "ci_low": 0.5,
+        "ci_high": 0.9052631578947368,
+        "n_valid": 19,
+        "n_total": 20
+      },
+      {
+        "language": "de",
+        "level": "subword",
+        "method_a": "gradient_saliency",
+        "method_b": "integrated_gradients",
+        "mean": 0.8455477597737661,
+        "ci_low": 0.7953810722945786,
+        "ci_high": 0.8905241412354415,
+        "n_valid": 20,
+        "n_total": 20
+      },
+      {
+        "language": "de",
+        "level": "subword",
+        "method_a": "gradient_saliency",
+        "method_b": "perturbation",
+        "mean": 0.28364997360740396,
+        "ci_low": 0.2011435101920783,
+        "ci_high": 0.3680742859114569,
+        "n_valid": 20,
+        "n_total": 20
+      },
+      {
+        "language": "de",
+        "level": "subword",
+        "method_a": "integrated_gradients",
+        "method_b": "perturbation",
+        "mean": 0.29516972063024693,
+        "ci_low": 0.20383281302031303,
+        "ci_high": 0.39988080888409844,
+        "n_valid": 20,
+        "n_total": 20
+      },
+      {
+        "language": "de",
+        "level": "word",
+        "method_a": "gradient_saliency",
+        "method_b": "integrated_gradients",
+        "mean": 0.8698809523809526,
+        "ci_low": 0.807261904761905,
+        "ci_high": 0.9261964285714286,
+        "n_valid": 20,
+        "n_total": 20
+      },
+      {
+        "language": "de",
+        "level": "word",
+        "method_a": "gradient_saliency",
+        "method_b": "perturbation",
+        "mean": 0.36928571428571433,
+        "ci_low": 0.1921041666666668,
+        "ci_high": 0.5278720238095238,
+        "n_valid": 20,
+        "n_total": 20
+      },
+      {
+        "language": "de",
+        "level": "word",
+        "method_a": "integrated_gradients",
+        "method_b": "perturbation",
+        "mean": 0.2760714285714286,
+        "ci_low": 0.09975297619047624,
+        "ci_high": 0.43728273809523804,
+        "n_valid": 20,
+        "n_total": 20
+      },
+      {
+        "language": "en",
+        "level": "span",
+        "method_a": "gradient_saliency",
+        "method_b": "integrated_gradients",
+        "mean": 0.9,
+        "ci_low": 0.7,
+        "ci_high": 1.0,
+        "n_valid": 20,
+        "n_total": 20
+      },
+      {
+        "language": "en",
+        "level": "span",
+        "method_a": "gradient_saliency",
+        "method_b": "perturbation",
+        "mean": 0.89,
+        "ci_low": 0.8,
+        "ci_high": 0.975,
+        "n_valid": 20,
+        "n_total": 20
+      },
+      {
+        "language": "en",
+        "level": "span",
+        "method_a": "integrated_gradients",
+        "method_b": "perturbation",
+        "mean": 0.79,
+        "ci_low": 0.5650000000000001,
+        "ci_high": 0.95,
+        "n_valid": 20,
+        "n_total": 20
+      },
+      {
+        "language": "en",
+        "level": "subword",
+        "method_a": "gradient_saliency",
+        "method_b": "integrated_gradients",
+        "mean": 0.871868131868132,
+        "ci_low": 0.8344297993672994,
+        "ci_high": 0.903427947052947,
+        "n_valid": 20,
+        "n_total": 20
+      },
+      {
+        "language": "en",
+        "level": "subword",
+        "method_a": "gradient_saliency",
+        "method_b": "perturbation",
+        "mean": 0.2392224442224442,
+        "ci_low": 0.11286324092574096,
+        "ci_high": 0.3627142440892441,
+        "n_valid": 20,
+        "n_total": 20
+      },
+      {
+        "language": "en",
+        "level": "subword",
+        "method_a": "integrated_gradients",
+        "method_b": "perturbation",
+        "mean": 0.28734432234432233,
+        "ci_low": 0.1610649766899767,
+        "ci_high": 0.40044588744588744,
+        "n_valid": 20,
+        "n_total": 20
+      },
+      {
+        "language": "en",
+        "level": "word",
+        "method_a": "gradient_saliency",
+        "method_b": "integrated_gradients",
+        "mean": 0.8795238095238094,
+        "ci_low": 0.850592261904762,
+        "ci_high": 0.9073809523809523,
+        "n_valid": 20,
+        "n_total": 20
+      },
+      {
+        "language": "en",
+        "level": "word",
+        "method_a": "gradient_saliency",
+        "method_b": "perturbation",
+        "mean": 0.4491666666666667,
+        "ci_low": 0.3425892857142859,
+        "ci_high": 0.548845238095238,
+        "n_valid": 20,
+        "n_total": 20
+      },
+      {
+        "language": "en",
+        "level": "word",
+        "method_a": "integrated_gradients",
+        "method_b": "perturbation",
+        "mean": 0.4639285714285715,
+        "ci_low": 0.3633154761904763,
+        "ci_high": 0.5566964285714284,
+        "n_valid": 20,
+        "n_total": 20
+      }
+    ],
+    "overall": [
+      {
+        "language": "de",
+        "level": "subword",
+        "mean": 0.4747891513371389,
+        "ci_low": 0.4213090802816036,
+        "ci_high": 0.5308873271121723,
+        "n_valid": 20,
+        "n_total": 20
+      },
+      {
+        "language": "de",
+        "level": "word",
+        "mean": 0.5050793650793651,
+        "ci_low": 0.39026190476190487,
+        "ci_high": 0.6112738095238096,
+        "n_valid": 20,
+        "n_total": 20
+      },
+      {
+        "language": "de",
+        "level": "span",
+        "mean": 0.8070175438596491,
+        "ci_low": 0.6491228070175437,
+        "ci_high": 0.9298245614035087,
+        "n_valid": 19,
+        "n_total": 20
+      },
+      {
+        "language": "en",
+        "level": "subword",
+        "mean": 0.46614496614496614,
+        "ci_low": 0.38186625874125885,
+        "ci_high": 0.5393520646020646,
+        "n_valid": 20,
+        "n_total": 20
+      },
+      {
+        "language": "en",
+        "level": "word",
+        "mean": 0.5975396825396827,
+        "ci_low": 0.5368244047619048,
+        "ci_high": 0.6598422619047619,
+        "n_valid": 20,
+        "n_total": 20
+      },
+      {
+        "language": "en",
+        "level": "span",
+        "mean": 0.86,
+        "ci_low": 0.7099999999999999,
+        "ci_high": 0.96,
+        "n_valid": 20,
+        "n_total": 20
+      }
+    ],
+    "changes": [
+      {
+        "language": "de",
+        "from_level": "subword",
+        "to_level": "word",
+        "mean": 0.030290213742226162,
+        "ci_low": -0.08191493982883288,
+        "ci_high": 0.14330144114141796,
+        "n_valid": 20,
+        "n_total": 20
+      },
+      {
+        "language": "de",
+        "from_level": "word",
+        "to_level": "span",
+        "mean": 0.3059314954051795,
+        "ci_low": 0.1260181704260651,
+        "ci_high": 0.4705263157894735,
+        "n_valid": 19,
+        "n_total": 20
+      },
+      {
+        "language": "de",
+        "from_level": "subword",
+        "to_level": "span",
+        "mean": 0.3289546167988403,
+        "ci_low": 0.15452978050501268,
+        "ci_high": 0.47357438914714445,
+        "n_valid": 19,
+        "n_total": 20
+      },
+      {
+        "language": "en",
+        "from_level": "subword",
+        "to_level": "word",
+        "mean": 0.13139471639471645,
+        "ci_low": 0.04533775252525263,
+        "ci_high": 0.23173414779664775,
+        "n_valid": 20,
+        "n_total": 20
+      },
+      {
+        "language": "en",
+        "from_level": "word",
+        "to_level": "span",
+        "mean": 0.2624603174603174,
+        "ci_low": 0.13340376984126973,
+        "ci_high": 0.3825406746031745,
+        "n_valid": 20,
+        "n_total": 20
+      },
+      {
+        "language": "en",
+        "from_level": "subword",
+        "to_level": "span",
+        "mean": 0.3938550338550338,
+        "ci_low": 0.22470378926628926,
+        "ci_high": 0.521469357031857,
+        "n_valid": 20,
+        "n_total": 20
+      }
+    ],
+    "bootstrap": {
+      "n_resamples": 2000,
+      "confidence": 0.95,
+      "seed": 42,
+      "unit": "sentence",
+      "interval": "percentile"
+    }
+  },
+  "settings": {
+    "max_span_words": 8,
+    "input_dir": "C:\\Users\\sriva\\Desktop\\Projects\\Personal Repositories\\explanation-unit-agreement\\results\\attributions"
+  }
+}

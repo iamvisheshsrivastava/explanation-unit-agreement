@@ -1,0 +1,215 @@
+{
+  "sentence_id": "de_0002",
+  "language": "de",
+  "levels": {
+    "subword": {
+      "units": [
+        {
+          "subword": "Sie",
+          "word_index": 0
+        },
+        {
+          "subword": "das",
+          "word_index": 2
+        },
+        {
+          "subword": "Buch",
+          "word_index": 3
+        },
+        {
+          "subword": "auf",
+          "word_index": 4
+        },
+        {
+          "subword": "den",
+          "word_index": 5
+        },
+        {
+          "subword": "Ti",
+          "word_index": 6
+        },
+        {
+          "subword": "##sch",
+          "word_index": 6
+        },
+        {
+          "subword": ",",
+          "word_index": 6
+        },
+        {
+          "subword": "bevor",
+          "word_index": 7
+        },
+        {
+          "subword": "sie",
+          "word_index": 8
+        },
+        {
+          "subword": "ging",
+          "word_index": 9
+        },
+        {
+          "subword": ".",
+          "word_index": 9
+        }
+      ],
+      "scores": {
+        "gradient_saliency": [
+          5.475228,
+          4.598315,
+          12.672107,
+          5.829991,
+          3.305953,
+          6.804829,
+          4.532552,
+          2.800946,
+          6.254846,
+          3.616135,
+          8.220377,
+          3.968655
+        ],
+        "integrated_gradients": [
+          24.763454,
+          16.856461,
+          25.876825,
+          18.689739,
+          14.679188,
+          15.791266,
+          14.695617,
+          12.418538,
+          27.696661,
+          18.087336,
+          27.469986,
+          13.229483
+        ],
+        "perturbation": [
+          0.328469,
+          0.57468,
+          0.854034,
+          1.557119,
+          0.936961,
+          0.49897,
+          0.973617,
+          0.54628,
+          0.228039,
+          0.206187,
+          3.373376,
+          0.216586
+        ]
+      }
+    },
+    "word": {
+      "units": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "scores": {
+        "gradient_saliency": [
+          5.475228,
+          4.598315,
+          12.672107,
+          5.829991,
+          3.305953,
+          14.138327,
+          6.254846,
+          3.616135,
+          12.189032
+        ],
+        "integrated_gradients": [
+          24.763454,
+          16.856461,
+          25.876825,
+          18.689739,
+          14.679188,
+          42.905421,
+          27.696661,
+          18.087336,
+          40.699469
+        ],
+        "perturbation": [
+          0.328469,
+          0.57468,
+          0.854034,
+          1.557119,
+          0.936961,
+          2.0188669999999997,
+          0.228039,
+          0.206187,
+          3.589962
+        ]
+      }
+    },
+    "span": {
+      "units": [
+        {
+          "word_indices": [
+            2,
+            3
+          ],
+          "text": "das Buch",
+          "kinds": [
+            "noun_chunk"
+          ],
+          "scored_word_indices": [
+            2,
+            3
+          ]
+        },
+        {
+          "word_indices": [
+            5,
+            6
+          ],
+          "text": "den Tisch,",
+          "kinds": [
+            "noun_chunk"
+          ],
+          "scored_word_indices": [
+            5,
+            6
+          ]
+        },
+        {
+          "word_indices": [
+            7,
+            8,
+            9
+          ],
+          "text": "bevor sie ging.",
+          "kinds": [
+            "verb_subtree"
+          ],
+          "scored_word_indices": [
+            7,
+            8,
+            9
+          ]
+        }
+      ],
+      "scores": {
+        "gradient_saliency": [
+          17.270422,
+          17.44428,
+          22.060012999999998
+        ],
+        "integrated_gradients": [
+          42.733286,
+          57.584609,
+          86.48346599999999
+        ],
+        "perturbation": [
+          1.4287139999999998,
+          2.955828,
+          4.024188
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "sentence_id": "en_0003",
+  "language": "en",
+  "levels": {
+    "subword": {
+      "units": [
+        {
+          "subword": "The",
+          "word_index": 0
+        },
+        {
+          "subword": "engineer",
+          "word_index": 1
+        },
+        {
+          "subword": "fixed",
+          "word_index": 2
+        },
+        {
+          "subword": "the",
+          "word_index": 3
+        },
+        {
+          "subword": "bug",
+          "word_index": 4
+        },
+        {
+          "subword": "late",
+          "word_index": 5
+        },
+        {
+          "subword": "night",
+          "word_index": 7
+        },
+        {
+          "subword": ".",
+          "word_index": 7
+        }
+      ],
+      "scores": {
+        "gradient_saliency": [
+          3.661462,
+          6.827228,
+          8.297234,
+          3.92162,
+          7.079783,
+          16.050047,
+          20.711708,
+          5.370757
+        ],
+        "integrated_gradients": [
+          11.624692,
+          18.44475,
+          22.270939,
+          13.641374,
+          23.445229,
+          37.145309,
+          42.544907,
+          19.519497
+        ],
+        "perturbation": [
+          1.270565,
+          0.658171,
+          0.770329,
+          1.606897,
+          0.320904,
+          2.481495,
+          4.838243,
+          0.991781
+        ]
+      }
+    },
+    "word": {
+      "units": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "scores": {
+        "gradient_saliency": [
+          3.661462,
+          6.827228,
+          8.297234,
+          3.92162,
+          7.079783,
+          16.050047,
+          26.082465000000003
+        ],
+        "integrated_gradients": [
+          11.624692,
+          18.44475,
+          22.270939,
+          13.641374,
+          23.445229,
+          37.145309,
+          62.064404
+        ],
+        "perturbation": [
+          1.270565,
+          0.658171,
+          0.770329,
+          1.606897,
+          0.320904,
+          2.481495,
+          5.830024
+        ]
+      }
+    },
+    "span": {
+      "units": [
+        {
+          "word_indices": [
+            0,
+            1
+          ],
+          "text": "The engineer",
+          "kinds": [
+            "noun_chunk"
+          ],
+          "scored_word_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "word_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "text": "The engineer fixed the bug late at night.",
+          "kinds": [
+            "verb_subtree"
+          ],
+          "scored_word_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "word_indices": [
+            3,
+            4
+          ],
+          "text": "the bug",
+          "kinds": [
+            "noun_chunk"
+          ],
+          "scored_word_indices": [
+            3,
+            4
+          ]
+        }
+      ],
+      "scores": {
+        "gradient_saliency": [
+          10.48869,
+          71.919839,
+          11.001403
+        ],
+        "integrated_gradients": [
+          30.069442,
+          188.636697,
+          37.086603000000004
+        ],
+        "perturbation": [
+          1.9287359999999998,
+          12.938385,
+          1.927801
+        ]
+      }
+    }
+  }
+}

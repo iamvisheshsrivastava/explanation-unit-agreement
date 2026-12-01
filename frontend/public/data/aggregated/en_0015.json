@@ -1,0 +1,202 @@
+{
+  "sentence_id": "en_0015",
+  "language": "en",
+  "levels": {
+    "subword": {
+      "units": [
+        {
+          "subword": "He",
+          "word_index": 0
+        },
+        {
+          "subword": "saved",
+          "word_index": 1
+        },
+        {
+          "subword": "enough",
+          "word_index": 2
+        },
+        {
+          "subword": "money",
+          "word_index": 3
+        },
+        {
+          "subword": "buy",
+          "word_index": 5
+        },
+        {
+          "subword": "a",
+          "word_index": 6
+        },
+        {
+          "subword": "new",
+          "word_index": 7
+        },
+        {
+          "subword": "bi",
+          "word_index": 8
+        },
+        {
+          "subword": "##cycle",
+          "word_index": 8
+        },
+        {
+          "subword": ".",
+          "word_index": 8
+        }
+      ],
+      "scores": {
+        "gradient_saliency": [
+          2.837224,
+          6.186788,
+          7.150349,
+          5.015482,
+          6.827335,
+          1.68156,
+          2.948354,
+          1.852532,
+          3.944321,
+          3.416675
+        ],
+        "integrated_gradients": [
+          29.82937,
+          34.880474,
+          35.274426,
+          25.712229,
+          29.768169,
+          17.376165,
+          19.263073,
+          18.785631,
+          29.686832,
+          37.350353
+        ],
+        "perturbation": [
+          0.008412,
+          0.195106,
+          1.536752,
+          0.571854,
+          2.413787,
+          0.969946,
+          0.043349,
+          0.085345,
+          0.065606,
+          0.975284
+        ]
+      }
+    },
+    "word": {
+      "units": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "scores": {
+        "gradient_saliency": [
+          2.837224,
+          6.186788,
+          7.150349,
+          5.015482,
+          6.827335,
+          1.68156,
+          2.948354,
+          9.213528
+        ],
+        "integrated_gradients": [
+          29.82937,
+          34.880474,
+          35.274426,
+          25.712229,
+          29.768169,
+          17.376165,
+          19.263073,
+          85.82281599999999
+        ],
+        "perturbation": [
+          0.008412,
+          0.195106,
+          1.536752,
+          0.571854,
+          2.413787,
+          0.969946,
+          0.043349,
+          1.126235
+        ]
+      }
+    },
+    "span": {
+      "units": [
+        {
+          "word_indices": [
+            2,
+            3
+          ],
+          "text": "enough money",
+          "kinds": [
+            "noun_chunk"
+          ],
+          "scored_word_indices": [
+            2,
+            3
+          ]
+        },
+        {
+          "word_indices": [
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "text": "to buy a new bicycle.",
+          "kinds": [
+            "verb_subtree"
+          ],
+          "scored_word_indices": [
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "word_indices": [
+            6,
+            7,
+            8
+          ],
+          "text": "a new bicycle.",
+          "kinds": [
+            "noun_chunk"
+          ],
+          "scored_word_indices": [
+            6,
+            7,
+            8
+          ]
+        }
+      ],
+      "scores": {
+        "gradient_saliency": [
+          12.165831,
+          20.670777,
+          13.843442
+        ],
+        "integrated_gradients": [
+          60.986655,
+          152.230223,
+          122.462054
+        ],
+        "perturbation": [
+          2.108606,
+          4.553317,
+          2.13953
+        ]
+      }
+    }
+  }
+}

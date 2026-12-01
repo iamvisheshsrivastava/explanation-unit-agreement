@@ -1,0 +1,171 @@
+{
+  "sentence_id": "en_0002",
+  "language": "en",
+  "levels": {
+    "subword": {
+      "units": [
+        {
+          "subword": "She",
+          "word_index": 0
+        },
+        {
+          "subword": "the",
+          "word_index": 2
+        },
+        {
+          "subword": "book",
+          "word_index": 3
+        },
+        {
+          "subword": "on",
+          "word_index": 4
+        },
+        {
+          "subword": "the",
+          "word_index": 5
+        },
+        {
+          "subword": "table",
+          "word_index": 6
+        },
+        {
+          "subword": "before",
+          "word_index": 7
+        },
+        {
+          "subword": "leaving",
+          "word_index": 8
+        },
+        {
+          "subword": ".",
+          "word_index": 8
+        }
+      ],
+      "scores": {
+        "gradient_saliency": [
+          10.47905,
+          5.435473,
+          14.922013,
+          6.897655,
+          5.207938,
+          12.091421,
+          10.826769,
+          13.282684,
+          7.32288
+        ],
+        "integrated_gradients": [
+          27.164055,
+          17.540384,
+          27.000645,
+          20.137486,
+          14.040927,
+          24.927509,
+          22.444914,
+          27.579809,
+          17.616558
+        ],
+        "perturbation": [
+          1.097187,
+          1.607366,
+          0.492429,
+          1.119225,
+          0.604399,
+          0.928871,
+          1.695868,
+          1.13978,
+          0.84337
+        ]
+      }
+    },
+    "word": {
+      "units": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "scores": {
+        "gradient_saliency": [
+          10.47905,
+          5.435473,
+          14.922013,
+          6.897655,
+          5.207938,
+          12.091421,
+          10.826769,
+          20.605564
+        ],
+        "integrated_gradients": [
+          27.164055,
+          17.540384,
+          27.000645,
+          20.137486,
+          14.040927,
+          24.927509,
+          22.444914,
+          45.196367
+        ],
+        "perturbation": [
+          1.097187,
+          1.607366,
+          0.492429,
+          1.119225,
+          0.604399,
+          0.928871,
+          1.695868,
+          1.98315
+        ]
+      }
+    },
+    "span": {
+      "units": [
+        {
+          "word_indices": [
+            2,
+            3
+          ],
+          "text": "the book",
+          "kinds": [
+            "noun_chunk"
+          ],
+          "scored_word_indices": [
+            2,
+            3
+          ]
+        },
+        {
+          "word_indices": [
+            5,
+            6
+          ],
+          "text": "the table",
+          "kinds": [
+            "noun_chunk"
+          ],
+          "scored_word_indices": [
+            5,
+            6
+          ]
+        }
+      ],
+      "scores": {
+        "gradient_saliency": [
+          20.357486,
+          17.299359000000003
+        ],
+        "integrated_gradients": [
+          44.541028999999995,
+          38.968436
+        ],
+        "perturbation": [
+          2.0997950000000003,
+          1.53327
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "sentence_id": "en_0011",
+  "language": "en",
+  "levels": {
+    "subword": {
+      "units": [
+        {
+          "subword": "The",
+          "word_index": 0
+        },
+        {
+          "subword": "teacher",
+          "word_index": 1
+        },
+        {
+          "subword": "explained",
+          "word_index": 2
+        },
+        {
+          "subword": "the",
+          "word_index": 3
+        },
+        {
+          "subword": "theorem",
+          "word_index": 4
+        },
+        {
+          "subword": "with",
+          "word_index": 5
+        },
+        {
+          "subword": "simple",
+          "word_index": 7
+        },
+        {
+          "subword": "example",
+          "word_index": 8
+        },
+        {
+          "subword": ".",
+          "word_index": 8
+        }
+      ],
+      "scores": {
+        "gradient_saliency": [
+          1.774402,
+          3.727282,
+          5.200742,
+          1.612334,
+          4.425477,
+          3.273462,
+          6.73328,
+          6.217986,
+          2.411592
+        ],
+        "integrated_gradients": [
+          7.300104,
+          12.677267,
+          14.289548,
+          9.042515,
+          15.817192,
+          13.612395,
+          18.839687,
+          22.57468,
+          13.117465
+        ],
+        "perturbation": [
+          0.903683,
+          0.348475,
+          1.442067,
+          1.584606,
+          0.581568,
+          4.356907,
+          3.627166,
+          0.948644,
+          0.427433
+        ]
+      }
+    },
+    "word": {
+      "units": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8
+      ],
+      "scores": {
+        "gradient_saliency": [
+          1.774402,
+          3.727282,
+          5.200742,
+          1.612334,
+          4.425477,
+          3.273462,
+          6.73328,
+          8.629578
+        ],
+        "integrated_gradients": [
+          7.300104,
+          12.677267,
+          14.289548,
+          9.042515,
+          15.817192,
+          13.612395,
+          18.839687,
+          35.692145
+        ],
+        "perturbation": [
+          0.903683,
+          0.348475,
+          1.442067,
+          1.584606,
+          0.581568,
+          4.356907,
+          3.627166,
+          1.376077
+        ]
+      }
+    },
+    "span": {
+      "units": [
+        {
+          "word_indices": [
+            0,
+            1
+          ],
+          "text": "The teacher",
+          "kinds": [
+            "noun_chunk"
+          ],
+          "scored_word_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "word_indices": [
+            3,
+            4
+          ],
+          "text": "the theorem",
+          "kinds": [
+            "noun_chunk"
+          ],
+          "scored_word_indices": [
+            3,
+            4
+          ]
+        },
+        {
+          "word_indices": [
+            6,
+            7,
+            8
+          ],
+          "text": "a simple example.",
+          "kinds": [
+            "noun_chunk"
+          ],
+          "scored_word_indices": [
+            7,
+            8
+          ]
+        }
+      ],
+      "scores": {
+        "gradient_saliency": [
+          5.501684,
+          6.037811,
+          15.362858
+        ],
+        "integrated_gradients": [
+          19.977371,
+          24.859707,
+          54.531831999999994
+        ],
+        "perturbation": [
+          1.252158,
+          2.166174,
+          5.003242999999999
+        ]
+      }
+    }
+  }
+}

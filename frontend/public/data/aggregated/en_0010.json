@@ -1,0 +1,192 @@
+{
+  "sentence_id": "en_0010",
+  "language": "en",
+  "levels": {
+    "subword": {
+      "units": [
+        {
+          "subword": "A",
+          "word_index": 0
+        },
+        {
+          "subword": "sudden",
+          "word_index": 1
+        },
+        {
+          "subword": "noise",
+          "word_index": 2
+        },
+        {
+          "subword": "start",
+          "word_index": 3
+        },
+        {
+          "subword": "##led",
+          "word_index": 3
+        },
+        {
+          "subword": "sleep",
+          "word_index": 5
+        },
+        {
+          "subword": "##ing",
+          "word_index": 5
+        },
+        {
+          "subword": "dog",
+          "word_index": 6
+        },
+        {
+          "subword": ".",
+          "word_index": 6
+        }
+      ],
+      "scores": {
+        "gradient_saliency": [
+          3.069388,
+          4.554293,
+          4.700364,
+          9.85809,
+          5.715845,
+          9.063064,
+          3.751591,
+          8.049297,
+          3.995376
+        ],
+        "integrated_gradients": [
+          9.579705,
+          16.9797,
+          15.840466,
+          23.011192,
+          22.065498,
+          20.100235,
+          12.552787,
+          21.853678,
+          13.990095
+        ],
+        "perturbation": [
+          2.264935,
+          1.468782,
+          1.450813,
+          0.781269,
+          3.737935,
+          3.95752,
+          5.093962,
+          3.588695,
+          3.392247
+        ]
+      }
+    },
+    "word": {
+      "units": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "scores": {
+        "gradient_saliency": [
+          3.069388,
+          4.554293,
+          4.700364,
+          15.573935,
+          12.814655,
+          12.044673
+        ],
+        "integrated_gradients": [
+          9.579705,
+          16.9797,
+          15.840466,
+          45.07669,
+          32.653022,
+          35.843773
+        ],
+        "perturbation": [
+          2.264935,
+          1.468782,
+          1.450813,
+          4.519204,
+          9.051482,
+          6.980942
+        ]
+      }
+    },
+    "span": {
+      "units": [
+        {
+          "word_indices": [
+            0,
+            1,
+            2
+          ],
+          "text": "A sudden noise",
+          "kinds": [
+            "noun_chunk"
+          ],
+          "scored_word_indices": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "word_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "text": "A sudden noise startled the sleeping dog.",
+          "kinds": [
+            "verb_subtree"
+          ],
+          "scored_word_indices": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "word_indices": [
+            4,
+            5,
+            6
+          ],
+          "text": "the sleeping dog.",
+          "kinds": [
+            "noun_chunk"
+          ],
+          "scored_word_indices": [
+            5,
+            6
+          ]
+        }
+      ],
+      "scores": {
+        "gradient_saliency": [
+          12.324045000000002,
+          52.757308,
+          24.859327999999998
+        ],
+        "integrated_gradients": [
+          42.399871000000005,
+          155.973356,
+          68.49679499999999
+        ],
+        "perturbation": [
+          5.18453,
+          25.736158,
+          16.032424
+        ]
+      }
+    }
+  }
+}

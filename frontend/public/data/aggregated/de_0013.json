@@ -1,0 +1,218 @@
+{
+  "sentence_id": "de_0013",
+  "language": "de",
+  "levels": {
+    "subword": {
+      "units": [
+        {
+          "subword": "Sie",
+          "word_index": 0
+        },
+        {
+          "subword": "fl",
+          "word_index": 1
+        },
+        {
+          "subword": "##üste",
+          "word_index": 1
+        },
+        {
+          "subword": "##rte",
+          "word_index": 1
+        },
+        {
+          "subword": "Ant",
+          "word_index": 3
+        },
+        {
+          "subword": "##wort",
+          "word_index": 3
+        },
+        {
+          "subword": ",",
+          "word_index": 3
+        },
+        {
+          "subword": "damit",
+          "word_index": 4
+        },
+        {
+          "subword": "niemand",
+          "word_index": 5
+        },
+        {
+          "subword": "sonst",
+          "word_index": 6
+        },
+        {
+          "subword": "sie",
+          "word_index": 7
+        },
+        {
+          "subword": "hören",
+          "word_index": 8
+        },
+        {
+          "subword": "konnte",
+          "word_index": 9
+        },
+        {
+          "subword": ".",
+          "word_index": 9
+        }
+      ],
+      "scores": {
+        "gradient_saliency": [
+          2.589114,
+          4.037739,
+          4.707214,
+          2.462141,
+          6.664861,
+          6.130249,
+          1.54354,
+          2.584273,
+          2.40752,
+          2.677508,
+          1.978239,
+          2.832108,
+          2.571876,
+          2.173159
+        ],
+        "integrated_gradients": [
+          13.957796,
+          14.386943,
+          18.286121,
+          15.575132,
+          21.911486,
+          29.986876,
+          9.885037,
+          14.602962,
+          16.737776,
+          16.557486,
+          12.217202,
+          15.790449,
+          18.381151,
+          17.32547
+        ],
+        "perturbation": [
+          0.028696,
+          0.396111,
+          0.029328,
+          2.865355,
+          2.036823,
+          3.965708,
+          0.360584,
+          0.412727,
+          0.134455,
+          0.054382,
+          0.142057,
+          0.174198,
+          0.224409,
+          0.911852
+        ]
+      }
+    },
+    "word": {
+      "units": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "scores": {
+        "gradient_saliency": [
+          2.589114,
+          11.207093999999998,
+          14.338650000000001,
+          2.584273,
+          2.40752,
+          2.677508,
+          1.978239,
+          2.832108,
+          4.745035
+        ],
+        "integrated_gradients": [
+          13.957796,
+          48.24819600000001,
+          61.783399,
+          14.602962,
+          16.737776,
+          16.557486,
+          12.217202,
+          15.790449,
+          35.706621
+        ],
+        "perturbation": [
+          0.028696,
+          3.290794,
+          6.363115,
+          0.412727,
+          0.134455,
+          0.054382,
+          0.142057,
+          0.174198,
+          1.136261
+        ]
+      }
+    },
+    "span": {
+      "units": [
+        {
+          "word_indices": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "text": "damit niemand sonst sie hören konnte.",
+          "kinds": [
+            "verb_subtree"
+          ],
+          "scored_word_indices": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "word_indices": [
+            7,
+            8
+          ],
+          "text": "sie hören",
+          "kinds": [
+            "verb_subtree"
+          ],
+          "scored_word_indices": [
+            7,
+            8
+          ]
+        }
+      ],
+      "scores": {
+        "gradient_saliency": [
+          17.224683,
+          4.810347
+        ],
+        "integrated_gradients": [
+          111.612496,
+          28.007651000000003
+        ],
+        "perturbation": [
+          2.05408,
+          0.31625499999999995
+        ]
+      }
+    }
+  }
+}

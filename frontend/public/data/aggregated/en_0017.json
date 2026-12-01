@@ -1,0 +1,209 @@
+{
+  "sentence_id": "en_0017",
+  "language": "en",
+  "levels": {
+    "subword": {
+      "units": [
+        {
+          "subword": "The",
+          "word_index": 0
+        },
+        {
+          "subword": "wait",
+          "word_index": 1
+        },
+        {
+          "subword": "##er",
+          "word_index": 1
+        },
+        {
+          "subword": "the",
+          "word_index": 3
+        },
+        {
+          "subword": "sou",
+          "word_index": 4
+        },
+        {
+          "subword": "##p",
+          "word_index": 4
+        },
+        {
+          "subword": "instead",
+          "word_index": 5
+        },
+        {
+          "subword": "of",
+          "word_index": 6
+        },
+        {
+          "subword": "the",
+          "word_index": 7
+        },
+        {
+          "subword": "sala",
+          "word_index": 8
+        },
+        {
+          "subword": "##d",
+          "word_index": 8
+        },
+        {
+          "subword": ".",
+          "word_index": 8
+        }
+      ],
+      "scores": {
+        "gradient_saliency": [
+          3.079245,
+          8.673287,
+          3.934079,
+          2.922637,
+          7.084449,
+          3.592615,
+          7.569454,
+          2.357338,
+          2.758559,
+          8.261606,
+          2.926693,
+          4.821445
+        ],
+        "integrated_gradients": [
+          10.482498,
+          21.442719,
+          14.355484,
+          13.116233,
+          18.217136,
+          12.618951,
+          25.569902,
+          13.377956,
+          12.734522,
+          22.671463,
+          12.771327,
+          19.00881
+        ],
+        "perturbation": [
+          0.777432,
+          0.528848,
+          1.801418,
+          1.907695,
+          0.64898,
+          0.860429,
+          0.179275,
+          0.338781,
+          2.165937,
+          0.827197,
+          1.036921,
+          1.29928
+        ]
+      }
+    },
+    "word": {
+      "units": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "scores": {
+        "gradient_saliency": [
+          3.079245,
+          12.607366,
+          2.922637,
+          10.677064,
+          7.569454,
+          2.357338,
+          2.758559,
+          16.009744
+        ],
+        "integrated_gradients": [
+          10.482498,
+          35.798203,
+          13.116233,
+          30.836087,
+          25.569902,
+          13.377956,
+          12.734522,
+          54.4516
+        ],
+        "perturbation": [
+          0.777432,
+          2.330266,
+          1.907695,
+          1.509409,
+          0.179275,
+          0.338781,
+          2.165937,
+          3.163398
+        ]
+      }
+    },
+    "span": {
+      "units": [
+        {
+          "word_indices": [
+            0,
+            1
+          ],
+          "text": "The waiter",
+          "kinds": [
+            "noun_chunk"
+          ],
+          "scored_word_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "word_indices": [
+            3,
+            4
+          ],
+          "text": "the soup",
+          "kinds": [
+            "noun_chunk"
+          ],
+          "scored_word_indices": [
+            3,
+            4
+          ]
+        },
+        {
+          "word_indices": [
+            7,
+            8
+          ],
+          "text": "the salad.",
+          "kinds": [
+            "noun_chunk"
+          ],
+          "scored_word_indices": [
+            7,
+            8
+          ]
+        }
+      ],
+      "scores": {
+        "gradient_saliency": [
+          15.686611000000001,
+          13.599701,
+          18.768303000000003
+        ],
+        "integrated_gradients": [
+          46.280701,
+          43.95232,
+          67.186122
+        ],
+        "perturbation": [
+          3.107698,
+          3.417104,
+          5.329335
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "sentence_id": "de_0018",
+  "language": "de",
+  "levels": {
+    "subword": {
+      "units": [
+        {
+          "subword": "Dichter",
+          "word_index": 0
+        },
+        {
+          "subword": "Ne",
+          "word_index": 1
+        },
+        {
+          "subword": "##bel",
+          "word_index": 1
+        },
+        {
+          "subword": "bed",
+          "word_index": 2
+        },
+        {
+          "subword": "##eckt",
+          "word_index": 2
+        },
+        {
+          "subword": "##e",
+          "word_index": 2
+        },
+        {
+          "subword": "heute",
+          "word_index": 3
+        },
+        {
+          "subword": "Morgen",
+          "word_index": 4
+        },
+        {
+          "subword": "Tal",
+          "word_index": 6
+        },
+        {
+          "subword": ".",
+          "word_index": 6
+        }
+      ],
+      "scores": {
+        "gradient_saliency": [
+          12.783486,
+          6.880271,
+          7.850263,
+          7.997618,
+          13.4869,
+          6.740888,
+          25.229464,
+          23.976351,
+          18.20158,
+          9.128923
+        ],
+        "integrated_gradients": [
+          18.872097,
+          13.932888,
+          15.670793,
+          17.58882,
+          25.366993,
+          14.817305,
+          37.184635,
+          50.860359,
+          40.336006,
+          18.947319
+        ],
+        "perturbation": [
+          0.168835,
+          0.005546,
+          0.569513,
+          1.077272,
+          1.947815,
+          1.698419,
+          0.676064,
+          0.826632,
+          3.362104,
+          0.830029
+        ]
+      }
+    },
+    "word": {
+      "units": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "scores": {
+        "gradient_saliency": [
+          12.783486,
+          14.730533999999999,
+          28.225406,
+          25.229464,
+          23.976351,
+          27.330503
+        ],
+        "integrated_gradients": [
+          18.872097,
+          29.603681,
+          57.773118,
+          37.184635,
+          50.860359,
+          59.283325
+        ],
+        "perturbation": [
+          0.168835,
+          0.5750590000000001,
+          4.723506,
+          0.676064,
+          0.826632,
+          4.192133
+        ]
+      }
+    },
+    "span": {
+      "units": [
+        {
+          "word_indices": [
+            0,
+            1
+          ],
+          "text": "Dichter Nebel",
+          "kinds": [
+            "noun_chunk"
+          ],
+          "scored_word_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "word_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "text": "Dichter Nebel bedeckte heute Morgen das Tal.",
+          "kinds": [
+            "verb_subtree"
+          ],
+          "scored_word_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6
+          ]
+        }
+      ],
+      "scores": {
+        "gradient_saliency": [
+          27.51402,
+          132.275744
+        ],
+        "integrated_gradients": [
+          48.475778000000005,
+          253.577215
+        ],
+        "perturbation": [
+          0.743894,
+          11.162229
+        ]
+      }
+    }
+  }
+}

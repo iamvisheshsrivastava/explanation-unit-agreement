@@ -1,0 +1,192 @@
+{
+  "sentence_id": "de_0007",
+  "language": "de",
+  "levels": {
+    "subword": {
+      "units": [
+        {
+          "subword": "Die",
+          "word_index": 0
+        },
+        {
+          "subword": "Kinder",
+          "word_index": 1
+        },
+        {
+          "subword": "bis",
+          "word_index": 3
+        },
+        {
+          "subword": "zum",
+          "word_index": 4
+        },
+        {
+          "subword": "Sonne",
+          "word_index": 5
+        },
+        {
+          "subword": "##nun",
+          "word_index": 5
+        },
+        {
+          "subword": "##ter",
+          "word_index": 5
+        },
+        {
+          "subword": "##gang",
+          "word_index": 5
+        },
+        {
+          "subword": "im",
+          "word_index": 6
+        },
+        {
+          "subword": "Park",
+          "word_index": 7
+        },
+        {
+          "subword": ".",
+          "word_index": 7
+        }
+      ],
+      "scores": {
+        "gradient_saliency": [
+          7.285622,
+          17.722681,
+          6.816677,
+          5.594524,
+          8.225938,
+          7.582203,
+          4.014826,
+          6.851959,
+          4.727476,
+          11.314769,
+          5.415576
+        ],
+        "integrated_gradients": [
+          18.10117,
+          33.178909,
+          23.985792,
+          18.746685,
+          19.68681,
+          19.335508,
+          14.28932,
+          20.493559,
+          18.574535,
+          23.412327,
+          17.374498
+        ],
+        "perturbation": [
+          2.073344,
+          1.655526,
+          1.724794,
+          0.795096,
+          0.45267,
+          0.13438,
+          0.112938,
+          0.197104,
+          0.090006,
+          1.241148,
+          0.416181
+        ]
+      }
+    },
+    "word": {
+      "units": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scores": {
+        "gradient_saliency": [
+          7.285622,
+          17.722681,
+          6.816677,
+          5.594524,
+          26.674926,
+          4.727476,
+          16.730345
+        ],
+        "integrated_gradients": [
+          18.10117,
+          33.178909,
+          23.985792,
+          18.746685,
+          73.805197,
+          18.574535,
+          40.786825
+        ],
+        "perturbation": [
+          2.073344,
+          1.655526,
+          1.724794,
+          0.795096,
+          0.897092,
+          0.090006,
+          1.6573289999999998
+        ]
+      }
+    },
+    "span": {
+      "units": [
+        {
+          "word_indices": [
+            0,
+            1
+          ],
+          "text": "Die Kinder",
+          "kinds": [
+            "noun_chunk"
+          ],
+          "scored_word_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "word_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "text": "Die Kinder spielten bis zum Sonnenuntergang im Park.",
+          "kinds": [
+            "verb_subtree"
+          ],
+          "scored_word_indices": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "scores": {
+        "gradient_saliency": [
+          25.008303,
+          85.552251
+        ],
+        "integrated_gradients": [
+          51.280079,
+          227.179113
+        ],
+        "perturbation": [
+          3.72887,
+          8.893187
+        ]
+      }
+    }
+  }
+}

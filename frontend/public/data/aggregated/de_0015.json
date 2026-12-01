@@ -1,0 +1,250 @@
+{
+  "sentence_id": "de_0015",
+  "language": "de",
+  "levels": {
+    "subword": {
+      "units": [
+        {
+          "subword": "Er",
+          "word_index": 0
+        },
+        {
+          "subword": "sp",
+          "word_index": 1
+        },
+        {
+          "subword": "##arte",
+          "word_index": 1
+        },
+        {
+          "subword": "gen",
+          "word_index": 2
+        },
+        {
+          "subword": "##ug",
+          "word_index": 2
+        },
+        {
+          "subword": "Geld",
+          "word_index": 3
+        },
+        {
+          "subword": ",",
+          "word_index": 3
+        },
+        {
+          "subword": "ein",
+          "word_index": 5
+        },
+        {
+          "subword": "neues",
+          "word_index": 6
+        },
+        {
+          "subword": "Fa",
+          "word_index": 7
+        },
+        {
+          "subword": "##hr",
+          "word_index": 7
+        },
+        {
+          "subword": "##rad",
+          "word_index": 7
+        },
+        {
+          "subword": "zu",
+          "word_index": 8
+        },
+        {
+          "subword": "ka",
+          "word_index": 9
+        },
+        {
+          "subword": "##ufen",
+          "word_index": 9
+        },
+        {
+          "subword": ".",
+          "word_index": 9
+        }
+      ],
+      "scores": {
+        "gradient_saliency": [
+          5.148773,
+          4.024782,
+          8.689484,
+          5.357628,
+          6.071138,
+          10.704079,
+          6.447174,
+          6.337763,
+          7.013917,
+          3.979993,
+          3.936442,
+          6.36698,
+          7.056179,
+          4.870793,
+          6.633575,
+          4.016112
+        ],
+        "integrated_gradients": [
+          11.93577,
+          10.088933,
+          17.94381,
+          13.626592,
+          13.284108,
+          22.057577,
+          14.327277,
+          15.448648,
+          15.894091,
+          9.660342,
+          10.83674,
+          13.644302,
+          18.054123,
+          13.26691,
+          18.655979,
+          10.121277
+        ],
+        "perturbation": [
+          0.485266,
+          0.128245,
+          0.223181,
+          0.091074,
+          0.713962,
+          1.721252,
+          1.783068,
+          2.822983,
+          0.246697,
+          0.214746,
+          0.416639,
+          0.130816,
+          2.068086,
+          0.494211,
+          0.038459,
+          0.936556
+        ]
+      }
+    },
+    "word": {
+      "units": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "scores": {
+        "gradient_saliency": [
+          5.148773,
+          12.714266,
+          11.428766,
+          17.151253,
+          6.337763,
+          7.013917,
+          14.283415,
+          7.056179,
+          15.52048
+        ],
+        "integrated_gradients": [
+          11.93577,
+          28.032743,
+          26.9107,
+          36.384854,
+          15.448648,
+          15.894091,
+          34.141384,
+          18.054123,
+          42.044166
+        ],
+        "perturbation": [
+          0.485266,
+          0.351426,
+          0.805036,
+          3.50432,
+          2.822983,
+          0.246697,
+          0.7622009999999999,
+          2.068086,
+          1.469226
+        ]
+      }
+    },
+    "span": {
+      "units": [
+        {
+          "word_indices": [
+            2,
+            3
+          ],
+          "text": "genug Geld,",
+          "kinds": [
+            "noun_chunk"
+          ],
+          "scored_word_indices": [
+            2,
+            3
+          ]
+        },
+        {
+          "word_indices": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "text": "um ein neues Fahrrad zu kaufen.",
+          "kinds": [
+            "verb_subtree"
+          ],
+          "scored_word_indices": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "word_indices": [
+            5,
+            6,
+            7
+          ],
+          "text": "ein neues Fahrrad",
+          "kinds": [
+            "noun_chunk"
+          ],
+          "scored_word_indices": [
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "scores": {
+        "gradient_saliency": [
+          28.580019,
+          50.211754,
+          27.635095
+        ],
+        "integrated_gradients": [
+          63.295553999999996,
+          125.582412,
+          65.484123
+        ],
+        "perturbation": [
+          4.309356,
+          7.369193,
+          3.8318809999999996
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "sentence_id": "de_0005",
+  "language": "de",
+  "levels": {
+    "subword": {
+      "units": [
+        {
+          "subword": "Der",
+          "word_index": 0
+        },
+        {
+          "subword": "Aus",
+          "word_index": 1
+        },
+        {
+          "subword": "##schuss",
+          "word_index": 1
+        },
+        {
+          "subword": "lehnte",
+          "word_index": 2
+        },
+        {
+          "subword": "den",
+          "word_index": 3
+        },
+        {
+          "subword": "Vor",
+          "word_index": 4
+        },
+        {
+          "subword": "##schlag",
+          "word_index": 4
+        },
+        {
+          "subword": "einer",
+          "word_index": 6
+        },
+        {
+          "subword": "langen",
+          "word_index": 7
+        },
+        {
+          "subword": "De",
+          "word_index": 8
+        },
+        {
+          "subword": "##bat",
+          "word_index": 8
+        },
+        {
+          "subword": "##te",
+          "word_index": 8
+        },
+        {
+          "subword": "ab",
+          "word_index": 9
+        },
+        {
+          "subword": ".",
+          "word_index": 9
+        }
+      ],
+      "scores": {
+        "gradient_saliency": [
+          2.332729,
+          2.500417,
+          4.686353,
+          7.470789,
+          2.590203,
+          4.222289,
+          7.106442,
+          5.93358,
+          9.109742,
+          3.972676,
+          9.83958,
+          2.881547,
+          3.984579,
+          3.071057
+        ],
+        "integrated_gradients": [
+          9.391961,
+          11.661808,
+          17.296816,
+          25.312016,
+          13.408369,
+          15.382583,
+          21.645256,
+          20.635916,
+          23.568008,
+          12.7748,
+          20.902372,
+          10.674203,
+          13.34315,
+          12.038953
+        ],
+        "perturbation": [
+          1.393903,
+          0.195819,
+          0.620393,
+          0.971916,
+          0.984838,
+          0.141368,
+          0.284953,
+          3.921276,
+          1.168664,
+          0.159329,
+          0.127349,
+          0.321876,
+          2.832734,
+          0.861377
+        ]
+      }
+    },
+    "word": {
+      "units": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9
+      ],
+      "scores": {
+        "gradient_saliency": [
+          2.332729,
+          7.186770000000001,
+          7.470789,
+          2.590203,
+          11.328731000000001,
+          5.93358,
+          9.109742,
+          16.693803,
+          7.055636
+        ],
+        "integrated_gradients": [
+          9.391961,
+          28.958624,
+          25.312016,
+          13.408369,
+          37.027839,
+          20.635916,
+          23.568008,
+          44.351375,
+          25.382103
+        ],
+        "perturbation": [
+          1.393903,
+          0.8162119999999999,
+          0.971916,
+          0.984838,
+          0.426321,
+          3.921276,
+          1.168664,
+          0.608554,
+          3.694111
+        ]
+      }
+    },
+    "span": {
+      "units": [
+        {
+          "word_indices": [
+            0,
+            1
+          ],
+          "text": "Der Ausschuss",
+          "kinds": [
+            "noun_chunk"
+          ],
+          "scored_word_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "word_indices": [
+            3,
+            4
+          ],
+          "text": "den Vorschlag",
+          "kinds": [
+            "noun_chunk"
+          ],
+          "scored_word_indices": [
+            3,
+            4
+          ]
+        },
+        {
+          "word_indices": [
+            6,
+            7,
+            8
+          ],
+          "text": "einer langen Debatte",
+          "kinds": [
+            "noun_chunk"
+          ],
+          "scored_word_indices": [
+            6,
+            7,
+            8
+          ]
+        }
+      ],
+      "scores": {
+        "gradient_saliency": [
+          9.519499000000001,
+          13.918934,
+          31.737125
+        ],
+        "integrated_gradients": [
+          38.350585,
+          50.436208,
+          88.55529899999999
+        ],
+        "perturbation": [
+          2.210115,
+          1.411159,
+          5.698494
+        ]
+      }
+    }
+  }
+}

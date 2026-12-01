@@ -1,0 +1,196 @@
+{
+  "sentence_id": "de_0011",
+  "language": "de",
+  "levels": {
+    "subword": {
+      "units": [
+        {
+          "subword": "Die",
+          "word_index": 0
+        },
+        {
+          "subword": "Lehrer",
+          "word_index": 1
+        },
+        {
+          "subword": "##in",
+          "word_index": 1
+        },
+        {
+          "subword": "erklärte",
+          "word_index": 2
+        },
+        {
+          "subword": "den",
+          "word_index": 3
+        },
+        {
+          "subword": "Satz",
+          "word_index": 4
+        },
+        {
+          "subword": "mit",
+          "word_index": 5
+        },
+        {
+          "subword": "einfachen",
+          "word_index": 7
+        },
+        {
+          "subword": "Beispiel",
+          "word_index": 8
+        },
+        {
+          "subword": ".",
+          "word_index": 8
+        }
+      ],
+      "scores": {
+        "gradient_saliency": [
+          2.278804,
+          3.571759,
+          2.38184,
+          5.958163,
+          2.025735,
+          5.057199,
+          4.791841,
+          10.561728,
+          8.769068,
+          3.423973
+        ],
+        "integrated_gradients": [
+          9.220452,
+          13.423173,
+          10.631359,
+          20.983896,
+          15.367619,
+          24.057823,
+          24.064005,
+          28.724548,
+          28.456947,
+          12.628437
+        ],
+        "perturbation": [
+          0.389553,
+          0.595291,
+          0.80179,
+          1.244718,
+          1.089718,
+          0.387461,
+          4.794463,
+          4.739669,
+          2.772223,
+          0.654079
+        ]
+      }
+    },
+    "word": {
+      "units": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8
+      ],
+      "scores": {
+        "gradient_saliency": [
+          2.278804,
+          5.9535990000000005,
+          5.958163,
+          2.025735,
+          5.057199,
+          4.791841,
+          10.561728,
+          12.193041000000001
+        ],
+        "integrated_gradients": [
+          9.220452,
+          24.054532000000002,
+          20.983896,
+          15.367619,
+          24.057823,
+          24.064005,
+          28.724548,
+          41.085384
+        ],
+        "perturbation": [
+          0.389553,
+          1.397081,
+          1.244718,
+          1.089718,
+          0.387461,
+          4.794463,
+          4.739669,
+          3.4263019999999997
+        ]
+      }
+    },
+    "span": {
+      "units": [
+        {
+          "word_indices": [
+            0,
+            1
+          ],
+          "text": "Die Lehrerin",
+          "kinds": [
+            "noun_chunk"
+          ],
+          "scored_word_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "word_indices": [
+            3,
+            4
+          ],
+          "text": "den Satz",
+          "kinds": [
+            "noun_chunk"
+          ],
+          "scored_word_indices": [
+            3,
+            4
+          ]
+        },
+        {
+          "word_indices": [
+            6,
+            7,
+            8
+          ],
+          "text": "einem einfachen Beispiel.",
+          "kinds": [
+            "noun_chunk"
+          ],
+          "scored_word_indices": [
+            7,
+            8
+          ]
+        }
+      ],
+      "scores": {
+        "gradient_saliency": [
+          8.232403000000001,
+          7.082934,
+          22.754769000000003
+        ],
+        "integrated_gradients": [
+          33.274984,
+          39.425442,
+          69.809932
+        ],
+        "perturbation": [
+          1.786634,
+          1.477179,
+          8.165970999999999
+        ]
+      }
+    }
+  }
+}

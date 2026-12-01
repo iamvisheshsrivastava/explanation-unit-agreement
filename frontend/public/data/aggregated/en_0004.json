@@ -1,0 +1,188 @@
+{
+  "sentence_id": "en_0004",
+  "language": "en",
+  "levels": {
+    "subword": {
+      "units": [
+        {
+          "subword": "Heavy",
+          "word_index": 0
+        },
+        {
+          "subword": "rain",
+          "word_index": 1
+        },
+        {
+          "subword": "delayed",
+          "word_index": 2
+        },
+        {
+          "subword": "flight",
+          "word_index": 4
+        },
+        {
+          "subword": "by",
+          "word_index": 5
+        },
+        {
+          "subword": "two",
+          "word_index": 6
+        },
+        {
+          "subword": "hours",
+          "word_index": 7
+        },
+        {
+          "subword": ".",
+          "word_index": 7
+        }
+      ],
+      "scores": {
+        "gradient_saliency": [
+          4.044459,
+          6.451412,
+          9.458881,
+          16.288866,
+          3.876828,
+          2.679512,
+          4.05047,
+          4.841697
+        ],
+        "integrated_gradients": [
+          12.631669,
+          18.327967,
+          26.678848,
+          30.72295,
+          14.561022,
+          9.686396,
+          13.138241,
+          13.78311
+        ],
+        "perturbation": [
+          0.950008,
+          0.084669,
+          2.484441,
+          4.626072,
+          1.37059,
+          0.674076,
+          1.080507,
+          0.436122
+        ]
+      }
+    },
+    "word": {
+      "units": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scores": {
+        "gradient_saliency": [
+          4.044459,
+          6.451412,
+          9.458881,
+          16.288866,
+          3.876828,
+          2.679512,
+          8.892167
+        ],
+        "integrated_gradients": [
+          12.631669,
+          18.327967,
+          26.678848,
+          30.72295,
+          14.561022,
+          9.686396,
+          26.921351
+        ],
+        "perturbation": [
+          0.950008,
+          0.084669,
+          2.484441,
+          4.626072,
+          1.37059,
+          0.674076,
+          1.516629
+        ]
+      }
+    },
+    "span": {
+      "units": [
+        {
+          "word_indices": [
+            0,
+            1
+          ],
+          "text": "Heavy rain",
+          "kinds": [
+            "noun_chunk"
+          ],
+          "scored_word_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "word_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "text": "Heavy rain delayed the flight by two hours.",
+          "kinds": [
+            "verb_subtree"
+          ],
+          "scored_word_indices": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "word_indices": [
+            6,
+            7
+          ],
+          "text": "two hours.",
+          "kinds": [
+            "noun_chunk"
+          ],
+          "scored_word_indices": [
+            6,
+            7
+          ]
+        }
+      ],
+      "scores": {
+        "gradient_saliency": [
+          10.495871000000001,
+          51.692125,
+          11.571679
+        ],
+        "integrated_gradients": [
+          30.959636000000003,
+          139.530203,
+          36.607747
+        ],
+        "perturbation": [
+          1.0346769999999998,
+          11.706484999999999,
+          2.190705
+        ]
+      }
+    }
+  }
+}

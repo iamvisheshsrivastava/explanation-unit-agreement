@@ -1,0 +1,187 @@
+{
+  "sentence_id": "en_0006",
+  "language": "en",
+  "levels": {
+    "subword": {
+      "units": [
+        {
+          "subword": "He",
+          "word_index": 0
+        },
+        {
+          "subword": "for",
+          "word_index": 1
+        },
+        {
+          "subword": "##got",
+          "word_index": 1
+        },
+        {
+          "subword": "his",
+          "word_index": 2
+        },
+        {
+          "subword": "um",
+          "word_index": 3
+        },
+        {
+          "subword": "##brella",
+          "word_index": 3
+        },
+        {
+          "subword": "the",
+          "word_index": 5
+        },
+        {
+          "subword": "coffee",
+          "word_index": 6
+        },
+        {
+          "subword": "shop",
+          "word_index": 7
+        },
+        {
+          "subword": "again",
+          "word_index": 8
+        },
+        {
+          "subword": ".",
+          "word_index": 8
+        }
+      ],
+      "scores": {
+        "gradient_saliency": [
+          2.939809,
+          7.59494,
+          17.020189,
+          3.761227,
+          3.939264,
+          7.603283,
+          4.242886,
+          6.300169,
+          8.207696,
+          8.006373,
+          3.166567
+        ],
+        "integrated_gradients": [
+          10.796785,
+          14.285281,
+          25.659393,
+          13.913468,
+          13.995776,
+          23.480112,
+          13.837967,
+          15.795417,
+          18.570061,
+          18.557186,
+          12.48486
+        ],
+        "perturbation": [
+          0.435439,
+          0.423018,
+          0.856965,
+          1.610476,
+          0.728631,
+          2.04532,
+          3.170952,
+          0.062943,
+          4.110614,
+          1.306008,
+          0.849491
+        ]
+      }
+    },
+    "word": {
+      "units": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "scores": {
+        "gradient_saliency": [
+          2.939809,
+          24.615129,
+          3.761227,
+          11.542547,
+          4.242886,
+          6.300169,
+          8.207696,
+          11.17294
+        ],
+        "integrated_gradients": [
+          10.796785,
+          39.944674,
+          13.913468,
+          37.475888,
+          13.837967,
+          15.795417,
+          18.570061,
+          31.042046
+        ],
+        "perturbation": [
+          0.435439,
+          1.279983,
+          1.610476,
+          2.773951,
+          3.170952,
+          0.062943,
+          4.110614,
+          2.155499
+        ]
+      }
+    },
+    "span": {
+      "units": [
+        {
+          "word_indices": [
+            2,
+            3
+          ],
+          "text": "his umbrella",
+          "kinds": [
+            "noun_chunk"
+          ],
+          "scored_word_indices": [
+            2,
+            3
+          ]
+        },
+        {
+          "word_indices": [
+            5,
+            6,
+            7
+          ],
+          "text": "the coffee shop",
+          "kinds": [
+            "noun_chunk"
+          ],
+          "scored_word_indices": [
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "scores": {
+        "gradient_saliency": [
+          15.303774,
+          18.750751
+        ],
+        "integrated_gradients": [
+          51.389356,
+          48.203445
+        ],
+        "perturbation": [
+          4.384427,
+          7.344509
+        ]
+      }
+    }
+  }
+}

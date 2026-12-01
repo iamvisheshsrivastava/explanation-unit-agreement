@@ -1,0 +1,152 @@
+{
+  "sentence_id": "de_0016",
+  "language": "de",
+  "levels": {
+    "subword": {
+      "units": [
+        {
+          "subword": "Der",
+          "word_index": 0
+        },
+        {
+          "subword": "wiederholt",
+          "word_index": 2
+        },
+        {
+          "subword": "##e",
+          "word_index": 2
+        },
+        {
+          "subword": "das",
+          "word_index": 3
+        },
+        {
+          "subword": "Experiment",
+          "word_index": 4
+        },
+        {
+          "subword": "dreimal",
+          "word_index": 5
+        },
+        {
+          "subword": ".",
+          "word_index": 5
+        }
+      ],
+      "scores": {
+        "gradient_saliency": [
+          12.05581,
+          20.941978,
+          6.94055,
+          7.889951,
+          21.736834,
+          14.996953,
+          6.783102
+        ],
+        "integrated_gradients": [
+          32.460087,
+          49.397186,
+          21.803263,
+          25.847275,
+          46.271473,
+          44.105724,
+          24.423265
+        ],
+        "perturbation": [
+          4.624478,
+          1.213636,
+          0.55822,
+          0.452342,
+          3.110828,
+          0.118155,
+          1.628114
+        ]
+      }
+    },
+    "word": {
+      "units": [
+        0,
+        2,
+        3,
+        4,
+        5
+      ],
+      "scores": {
+        "gradient_saliency": [
+          12.05581,
+          27.882528,
+          7.889951,
+          21.736834,
+          21.780055
+        ],
+        "integrated_gradients": [
+          32.460087,
+          71.20044899999999,
+          25.847275,
+          46.271473,
+          68.528989
+        ],
+        "perturbation": [
+          4.624478,
+          1.771856,
+          0.452342,
+          3.110828,
+          1.746269
+        ]
+      }
+    },
+    "span": {
+      "units": [
+        {
+          "word_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "text": "Der Wissenschaftler wiederholte das Experiment dreimal.",
+          "kinds": [
+            "verb_subtree"
+          ],
+          "scored_word_indices": [
+            0,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "word_indices": [
+            3,
+            4
+          ],
+          "text": "das Experiment",
+          "kinds": [
+            "noun_chunk"
+          ],
+          "scored_word_indices": [
+            3,
+            4
+          ]
+        }
+      ],
+      "scores": {
+        "gradient_saliency": [
+          91.345178,
+          29.626785
+        ],
+        "integrated_gradients": [
+          244.30827299999999,
+          72.118748
+        ],
+        "perturbation": [
+          11.705773,
+          3.5631700000000004
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "sentence_id": "en_0008",
+  "language": "en",
+  "levels": {
+    "subword": {
+      "units": [
+        {
+          "subword": "Our",
+          "word_index": 0
+        },
+        {
+          "subword": "team",
+          "word_index": 1
+        },
+        {
+          "subword": "won",
+          "word_index": 2
+        },
+        {
+          "subword": "the",
+          "word_index": 3
+        },
+        {
+          "subword": "match",
+          "word_index": 4
+        },
+        {
+          "subword": "despite",
+          "word_index": 5
+        },
+        {
+          "subword": "injuries",
+          "word_index": 7
+        },
+        {
+          "subword": ".",
+          "word_index": 7
+        }
+      ],
+      "scores": {
+        "gradient_saliency": [
+          9.028927,
+          3.827247,
+          3.538562,
+          2.547326,
+          4.881217,
+          9.634447,
+          17.835981,
+          3.996112
+        ],
+        "integrated_gradients": [
+          15.734963,
+          9.397845,
+          10.468632,
+          9.664697,
+          11.375012,
+          22.486885,
+          34.929131,
+          9.489629
+        ],
+        "perturbation": [
+          1.478883,
+          0.53448,
+          0.787768,
+          1.723448,
+          0.398285,
+          2.59414,
+          1.22455,
+          0.700291
+        ]
+      }
+    },
+    "word": {
+      "units": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "scores": {
+        "gradient_saliency": [
+          9.028927,
+          3.827247,
+          3.538562,
+          2.547326,
+          4.881217,
+          9.634447,
+          21.832093
+        ],
+        "integrated_gradients": [
+          15.734963,
+          9.397845,
+          10.468632,
+          9.664697,
+          11.375012,
+          22.486885,
+          44.41876
+        ],
+        "perturbation": [
+          1.478883,
+          0.53448,
+          0.787768,
+          1.723448,
+          0.398285,
+          2.59414,
+          1.924841
+        ]
+      }
+    },
+    "span": {
+      "units": [
+        {
+          "word_indices": [
+            0,
+            1
+          ],
+          "text": "Our team",
+          "kinds": [
+            "noun_chunk"
+          ],
+          "scored_word_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "word_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "text": "Our team won the match despite the injuries.",
+          "kinds": [
+            "verb_subtree"
+          ],
+          "scored_word_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "word_indices": [
+            3,
+            4
+          ],
+          "text": "the match",
+          "kinds": [
+            "noun_chunk"
+          ],
+          "scored_word_indices": [
+            3,
+            4
+          ]
+        }
+      ],
+      "scores": {
+        "gradient_saliency": [
+          12.856174,
+          55.289819,
+          7.428543
+        ],
+        "integrated_gradients": [
+          25.132808,
+          123.546794,
+          21.039709000000002
+        ],
+        "perturbation": [
+          2.013363,
+          9.441845,
+          2.121733
+        ]
+      }
+    }
+  }
+}

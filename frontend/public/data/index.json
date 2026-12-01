@@ -1,0 +1,202 @@
+[
+  {
+    "sentence_id": "de_0001",
+    "language": "de",
+    "text": "Die Katze, die die Maus jagte, war müde."
+  },
+  {
+    "sentence_id": "de_0002",
+    "language": "de",
+    "text": "Sie legte das Buch auf den Tisch, bevor sie ging."
+  },
+  {
+    "sentence_id": "de_0003",
+    "language": "de",
+    "text": "Der Ingenieur behob den Fehler spät in der Nacht."
+  },
+  {
+    "sentence_id": "de_0004",
+    "language": "de",
+    "text": "Starker Regen verzögerte den Flug um zwei Stunden."
+  },
+  {
+    "sentence_id": "de_0005",
+    "language": "de",
+    "text": "Der Ausschuss lehnte den Vorschlag nach einer langen Debatte ab."
+  },
+  {
+    "sentence_id": "de_0006",
+    "language": "de",
+    "text": "Er vergaß seinen Regenschirm wieder im Café."
+  },
+  {
+    "sentence_id": "de_0007",
+    "language": "de",
+    "text": "Die Kinder spielten bis zum Sonnenuntergang im Park."
+  },
+  {
+    "sentence_id": "de_0008",
+    "language": "de",
+    "text": "Unser Team gewann das Spiel trotz der Verletzungen."
+  },
+  {
+    "sentence_id": "de_0009",
+    "language": "de",
+    "text": "Das Museum verlängerte seine Öffnungszeiten für die Sommerausstellung."
+  },
+  {
+    "sentence_id": "de_0010",
+    "language": "de",
+    "text": "Ein plötzliches Geräusch erschreckte den schlafenden Hund."
+  },
+  {
+    "sentence_id": "de_0011",
+    "language": "de",
+    "text": "Die Lehrerin erklärte den Satz mit einem einfachen Beispiel."
+  },
+  {
+    "sentence_id": "de_0012",
+    "language": "de",
+    "text": "Das Unternehmen meldete Rekordgewinne in diesem Quartal."
+  },
+  {
+    "sentence_id": "de_0013",
+    "language": "de",
+    "text": "Sie flüsterte die Antwort, damit niemand sonst sie hören konnte."
+  },
+  {
+    "sentence_id": "de_0014",
+    "language": "de",
+    "text": "Die Brücke wurde wegen Notreparaturen gesperrt."
+  },
+  {
+    "sentence_id": "de_0015",
+    "language": "de",
+    "text": "Er sparte genug Geld, um ein neues Fahrrad zu kaufen."
+  },
+  {
+    "sentence_id": "de_0016",
+    "language": "de",
+    "text": "Der Wissenschaftler wiederholte das Experiment dreimal."
+  },
+  {
+    "sentence_id": "de_0017",
+    "language": "de",
+    "text": "Der Kellner empfahl die Suppe anstelle des Salats."
+  },
+  {
+    "sentence_id": "de_0018",
+    "language": "de",
+    "text": "Dichter Nebel bedeckte heute Morgen das Tal."
+  },
+  {
+    "sentence_id": "de_0019",
+    "language": "de",
+    "text": "Der Präsident unterschrieb die Vereinbarung vor Reportern."
+  },
+  {
+    "sentence_id": "de_0020",
+    "language": "de",
+    "text": "Die alte Uhr blieb nach dem Sturm stehen."
+  },
+  {
+    "sentence_id": "en_0001",
+    "language": "en",
+    "text": "The cat that chased the mouse was tired."
+  },
+  {
+    "sentence_id": "en_0002",
+    "language": "en",
+    "text": "She placed the book on the table before leaving."
+  },
+  {
+    "sentence_id": "en_0003",
+    "language": "en",
+    "text": "The engineer fixed the bug late at night."
+  },
+  {
+    "sentence_id": "en_0004",
+    "language": "en",
+    "text": "Heavy rain delayed the flight by two hours."
+  },
+  {
+    "sentence_id": "en_0005",
+    "language": "en",
+    "text": "The committee rejected the proposal after a long debate."
+  },
+  {
+    "sentence_id": "en_0006",
+    "language": "en",
+    "text": "He forgot his umbrella at the coffee shop again."
+  },
+  {
+    "sentence_id": "en_0007",
+    "language": "en",
+    "text": "The children played in the park until sunset."
+  },
+  {
+    "sentence_id": "en_0008",
+    "language": "en",
+    "text": "Our team won the match despite the injuries."
+  },
+  {
+    "sentence_id": "en_0009",
+    "language": "en",
+    "text": "The museum extended its hours for the summer exhibit."
+  },
+  {
+    "sentence_id": "en_0010",
+    "language": "en",
+    "text": "A sudden noise startled the sleeping dog."
+  },
+  {
+    "sentence_id": "en_0011",
+    "language": "en",
+    "text": "The teacher explained the theorem with a simple example."
+  },
+  {
+    "sentence_id": "en_0012",
+    "language": "en",
+    "text": "The company announced record profits this quarter."
+  },
+  {
+    "sentence_id": "en_0013",
+    "language": "en",
+    "text": "She whispered the answer so no one else could hear."
+  },
+  {
+    "sentence_id": "en_0014",
+    "language": "en",
+    "text": "The bridge was closed for emergency repairs."
+  },
+  {
+    "sentence_id": "en_0015",
+    "language": "en",
+    "text": "He saved enough money to buy a new bicycle."
+  },
+  {
+    "sentence_id": "en_0016",
+    "language": "en",
+    "text": "The scientist repeated the experiment three times."
+  },
+  {
+    "sentence_id": "en_0017",
+    "language": "en",
+    "text": "The waiter recommended the soup instead of the salad."
+  },
+  {
+    "sentence_id": "en_0018",
+    "language": "en",
+    "text": "A thick fog covered the valley this morning."
+  },
+  {
+    "sentence_id": "en_0019",
+    "language": "en",
+    "text": "The president signed the agreement in front of reporters."
+  },
+  {
+    "sentence_id": "en_0020",
+    "language": "en",
+    "text": "The old clock stopped working after the storm."
+  }
+]

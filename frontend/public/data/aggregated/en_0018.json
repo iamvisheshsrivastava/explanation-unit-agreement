@@ -1,0 +1,189 @@
+{
+  "sentence_id": "en_0018",
+  "language": "en",
+  "levels": {
+    "subword": {
+      "units": [
+        {
+          "subword": "A",
+          "word_index": 0
+        },
+        {
+          "subword": "fog",
+          "word_index": 2
+        },
+        {
+          "subword": "covered",
+          "word_index": 3
+        },
+        {
+          "subword": "the",
+          "word_index": 4
+        },
+        {
+          "subword": "valley",
+          "word_index": 5
+        },
+        {
+          "subword": "this",
+          "word_index": 6
+        },
+        {
+          "subword": "morning",
+          "word_index": 7
+        },
+        {
+          "subword": ".",
+          "word_index": 7
+        }
+      ],
+      "scores": {
+        "gradient_saliency": [
+          5.967631,
+          19.553503,
+          8.755139,
+          3.381938,
+          7.743351,
+          6.409324,
+          9.321885,
+          4.799814
+        ],
+        "integrated_gradients": [
+          17.537041,
+          38.93383,
+          23.894314,
+          12.575944,
+          17.477352,
+          15.809003,
+          21.865801,
+          14.783436
+        ],
+        "perturbation": [
+          4.374061,
+          3.87702,
+          1.392442,
+          0.570628,
+          0.573883,
+          1.098894,
+          0.082371,
+          0.536669
+        ]
+      }
+    },
+    "word": {
+      "units": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scores": {
+        "gradient_saliency": [
+          5.967631,
+          19.553503,
+          8.755139,
+          3.381938,
+          7.743351,
+          6.409324,
+          14.121699
+        ],
+        "integrated_gradients": [
+          17.537041,
+          38.93383,
+          23.894314,
+          12.575944,
+          17.477352,
+          15.809003,
+          36.649237
+        ],
+        "perturbation": [
+          4.374061,
+          3.87702,
+          1.392442,
+          0.570628,
+          0.573883,
+          1.098894,
+          0.6190399999999999
+        ]
+      }
+    },
+    "span": {
+      "units": [
+        {
+          "word_indices": [
+            0,
+            1,
+            2
+          ],
+          "text": "A thick fog",
+          "kinds": [
+            "noun_chunk"
+          ],
+          "scored_word_indices": [
+            0,
+            2
+          ]
+        },
+        {
+          "word_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "text": "A thick fog covered the valley this morning.",
+          "kinds": [
+            "verb_subtree"
+          ],
+          "scored_word_indices": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "word_indices": [
+            4,
+            5
+          ],
+          "text": "the valley",
+          "kinds": [
+            "noun_chunk"
+          ],
+          "scored_word_indices": [
+            4,
+            5
+          ]
+        }
+      ],
+      "scores": {
+        "gradient_saliency": [
+          25.521134,
+          65.932585,
+          11.125288999999999
+        ],
+        "integrated_gradients": [
+          56.470871,
+          162.876721,
+          30.053296
+        ],
+        "perturbation": [
+          8.251081,
+          12.505968,
+          1.144511
+        ]
+      }
+    }
+  }
+}

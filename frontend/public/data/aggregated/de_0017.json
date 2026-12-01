@@ -1,0 +1,237 @@
+{
+  "sentence_id": "de_0017",
+  "language": "de",
+  "levels": {
+    "subword": {
+      "units": [
+        {
+          "subword": "Der",
+          "word_index": 0
+        },
+        {
+          "subword": "Ke",
+          "word_index": 1
+        },
+        {
+          "subword": "##ll",
+          "word_index": 1
+        },
+        {
+          "subword": "##ner",
+          "word_index": 1
+        },
+        {
+          "subword": "em",
+          "word_index": 2
+        },
+        {
+          "subword": "##pf",
+          "word_index": 2
+        },
+        {
+          "subword": "##ahl",
+          "word_index": 2
+        },
+        {
+          "subword": "Su",
+          "word_index": 4
+        },
+        {
+          "subword": "##ppe",
+          "word_index": 4
+        },
+        {
+          "subword": "ans",
+          "word_index": 5
+        },
+        {
+          "subword": "##telle",
+          "word_index": 5
+        },
+        {
+          "subword": "des",
+          "word_index": 6
+        },
+        {
+          "subword": "Sala",
+          "word_index": 7
+        },
+        {
+          "subword": "##ts",
+          "word_index": 7
+        },
+        {
+          "subword": ".",
+          "word_index": 7
+        }
+      ],
+      "scores": {
+        "gradient_saliency": [
+          4.453879,
+          3.331176,
+          3.81264,
+          2.876029,
+          4.610574,
+          7.125415,
+          6.77192,
+          5.426159,
+          6.278591,
+          2.929903,
+          4.908872,
+          3.822281,
+          4.920357,
+          2.002246,
+          3.949763
+        ],
+        "integrated_gradients": [
+          13.925502,
+          10.189708,
+          10.338533,
+          11.586083,
+          14.579137,
+          20.107273,
+          25.568043,
+          14.026115,
+          17.901468,
+          15.820637,
+          20.445999,
+          14.678385,
+          14.240182,
+          9.549139,
+          12.092909
+        ],
+        "perturbation": [
+          0.547279,
+          0.122244,
+          0.172634,
+          0.653467,
+          0.225552,
+          0.358641,
+          0.656841,
+          0.822748,
+          1.448341,
+          0.040699,
+          0.322857,
+          1.744314,
+          0.122112,
+          0.78825,
+          0.425945
+        ]
+      }
+    },
+    "word": {
+      "units": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scores": {
+        "gradient_saliency": [
+          4.453879,
+          10.019845,
+          18.507908999999998,
+          11.70475,
+          7.838775,
+          3.822281,
+          10.872366
+        ],
+        "integrated_gradients": [
+          13.925502,
+          32.114324,
+          60.254453,
+          31.927583000000002,
+          36.266636,
+          14.678385,
+          35.88223
+        ],
+        "perturbation": [
+          0.547279,
+          0.948345,
+          1.241034,
+          2.271089,
+          0.363556,
+          1.744314,
+          1.3363070000000001
+        ]
+      }
+    },
+    "span": {
+      "units": [
+        {
+          "word_indices": [
+            0,
+            1
+          ],
+          "text": "Der Kellner",
+          "kinds": [
+            "noun_chunk"
+          ],
+          "scored_word_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "word_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "text": "Der Kellner empfahl die Suppe anstelle des Salats.",
+          "kinds": [
+            "verb_subtree"
+          ],
+          "scored_word_indices": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "word_indices": [
+            6,
+            7
+          ],
+          "text": "des Salats.",
+          "kinds": [
+            "noun_chunk"
+          ],
+          "scored_word_indices": [
+            6,
+            7
+          ]
+        }
+      ],
+      "scores": {
+        "gradient_saliency": [
+          14.473724,
+          67.219805,
+          14.694647
+        ],
+        "integrated_gradients": [
+          46.039826000000005,
+          225.049113,
+          50.560615
+        ],
+        "perturbation": [
+          1.4956239999999998,
+          8.451924,
+          3.080621
+        ]
+      }
+    }
+  }
+}

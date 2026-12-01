@@ -1,0 +1,177 @@
+{
+  "sentence_id": "en_0014",
+  "language": "en",
+  "levels": {
+    "subword": {
+      "units": [
+        {
+          "subword": "The",
+          "word_index": 0
+        },
+        {
+          "subword": "bridge",
+          "word_index": 1
+        },
+        {
+          "subword": "was",
+          "word_index": 2
+        },
+        {
+          "subword": "closed",
+          "word_index": 3
+        },
+        {
+          "subword": "for",
+          "word_index": 4
+        },
+        {
+          "subword": "repairs",
+          "word_index": 6
+        },
+        {
+          "subword": ".",
+          "word_index": 6
+        }
+      ],
+      "scores": {
+        "gradient_saliency": [
+          4.163975,
+          11.444784,
+          3.621622,
+          8.508285,
+          4.578344,
+          28.285046,
+          4.873605
+        ],
+        "integrated_gradients": [
+          11.524565,
+          26.287231,
+          15.761742,
+          24.391779,
+          20.58009,
+          61.413429,
+          18.064089
+        ],
+        "perturbation": [
+          0.267491,
+          0.867681,
+          1.039745,
+          1.912067,
+          3.175961,
+          5.32163,
+          0.923171
+        ]
+      }
+    },
+    "word": {
+      "units": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "scores": {
+        "gradient_saliency": [
+          4.163975,
+          11.444784,
+          3.621622,
+          8.508285,
+          4.578344,
+          33.158651
+        ],
+        "integrated_gradients": [
+          11.524565,
+          26.287231,
+          15.761742,
+          24.391779,
+          20.58009,
+          79.477518
+        ],
+        "perturbation": [
+          0.267491,
+          0.867681,
+          1.039745,
+          1.912067,
+          3.175961,
+          6.244801
+        ]
+      }
+    },
+    "span": {
+      "units": [
+        {
+          "word_indices": [
+            0,
+            1
+          ],
+          "text": "The bridge",
+          "kinds": [
+            "noun_chunk"
+          ],
+          "scored_word_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "word_indices": [
+            0,
+            1,
+            2
+          ],
+          "text": "The bridge was",
+          "kinds": [
+            "verb_subtree"
+          ],
+          "scored_word_indices": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "word_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "text": "The bridge was closed for emergency repairs.",
+          "kinds": [
+            "verb_subtree"
+          ],
+          "scored_word_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6
+          ]
+        }
+      ],
+      "scores": {
+        "gradient_saliency": [
+          15.608759,
+          19.230381,
+          65.475661
+        ],
+        "integrated_gradients": [
+          37.811796,
+          53.573538,
+          178.022925
+        ],
+        "perturbation": [
+          1.135172,
+          2.1749169999999998,
+          13.507746
+        ]
+      }
+    }
+  }
+}

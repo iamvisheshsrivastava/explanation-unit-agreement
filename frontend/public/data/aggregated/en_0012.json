@@ -1,0 +1,175 @@
+{
+  "sentence_id": "en_0012",
+  "language": "en",
+  "levels": {
+    "subword": {
+      "units": [
+        {
+          "subword": "The",
+          "word_index": 0
+        },
+        {
+          "subword": "company",
+          "word_index": 1
+        },
+        {
+          "subword": "announced",
+          "word_index": 2
+        },
+        {
+          "subword": "record",
+          "word_index": 3
+        },
+        {
+          "subword": "profits",
+          "word_index": 4
+        },
+        {
+          "subword": "quarter",
+          "word_index": 6
+        },
+        {
+          "subword": ".",
+          "word_index": 6
+        }
+      ],
+      "scores": {
+        "gradient_saliency": [
+          6.02172,
+          6.012786,
+          13.427019,
+          7.78238,
+          14.108754,
+          35.529308,
+          15.357527
+        ],
+        "integrated_gradients": [
+          16.614477,
+          19.496469,
+          28.056335,
+          21.98173,
+          31.49387,
+          65.016006,
+          32.310204
+        ],
+        "perturbation": [
+          0.994084,
+          0.965747,
+          1.081549,
+          1.11963,
+          0.67057,
+          2.333457,
+          0.807327
+        ]
+      }
+    },
+    "word": {
+      "units": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "scores": {
+        "gradient_saliency": [
+          6.02172,
+          6.012786,
+          13.427019,
+          7.78238,
+          14.108754,
+          50.886835
+        ],
+        "integrated_gradients": [
+          16.614477,
+          19.496469,
+          28.056335,
+          21.98173,
+          31.49387,
+          97.32621
+        ],
+        "perturbation": [
+          0.994084,
+          0.965747,
+          1.081549,
+          1.11963,
+          0.67057,
+          3.140784
+        ]
+      }
+    },
+    "span": {
+      "units": [
+        {
+          "word_indices": [
+            0,
+            1
+          ],
+          "text": "The company",
+          "kinds": [
+            "noun_chunk"
+          ],
+          "scored_word_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "word_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "text": "The company announced record profits this quarter.",
+          "kinds": [
+            "verb_subtree"
+          ],
+          "scored_word_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6
+          ]
+        },
+        {
+          "word_indices": [
+            3,
+            4
+          ],
+          "text": "record profits",
+          "kinds": [
+            "noun_chunk"
+          ],
+          "scored_word_indices": [
+            3,
+            4
+          ]
+        }
+      ],
+      "scores": {
+        "gradient_saliency": [
+          12.034506,
+          98.239494,
+          21.891134
+        ],
+        "integrated_gradients": [
+          36.110946,
+          214.969091,
+          53.4756
+        ],
+        "perturbation": [
+          1.9598309999999999,
+          7.972364,
+          1.7902
+        ]
+      }
+    }
+  }
+}

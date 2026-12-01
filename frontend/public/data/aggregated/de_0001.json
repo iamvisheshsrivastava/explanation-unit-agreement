@@ -1,0 +1,251 @@
+{
+  "sentence_id": "de_0001",
+  "language": "de",
+  "levels": {
+    "subword": {
+      "units": [
+        {
+          "subword": "Die",
+          "word_index": 0
+        },
+        {
+          "subword": "Katz",
+          "word_index": 1
+        },
+        {
+          "subword": "##e",
+          "word_index": 1
+        },
+        {
+          "subword": ",",
+          "word_index": 1
+        },
+        {
+          "subword": "die",
+          "word_index": 2
+        },
+        {
+          "subword": "die",
+          "word_index": 3
+        },
+        {
+          "subword": "Mau",
+          "word_index": 4
+        },
+        {
+          "subword": "##s",
+          "word_index": 4
+        },
+        {
+          "subword": "jag",
+          "word_index": 5
+        },
+        {
+          "subword": "##te",
+          "word_index": 5
+        },
+        {
+          "subword": ",",
+          "word_index": 5
+        },
+        {
+          "subword": "m",
+          "word_index": 7
+        },
+        {
+          "subword": "##üde",
+          "word_index": 7
+        },
+        {
+          "subword": ".",
+          "word_index": 7
+        }
+      ],
+      "scores": {
+        "gradient_saliency": [
+          15.227975,
+          12.885715,
+          7.507208,
+          6.699015,
+          13.647646,
+          14.383953,
+          6.942404,
+          5.778837,
+          14.021954,
+          11.60704,
+          5.783958,
+          7.621763,
+          16.027981,
+          8.120489
+        ],
+        "integrated_gradients": [
+          19.298689,
+          31.22641,
+          22.251925,
+          13.796003,
+          19.955465,
+          18.482897,
+          15.530604,
+          10.2036,
+          25.292336,
+          17.673206,
+          14.747526,
+          19.872793,
+          38.025593,
+          15.247097
+        ],
+        "perturbation": [
+          3.647429,
+          3.064646,
+          0.360733,
+          3.266336,
+          2.664833,
+          1.917061,
+          0.586401,
+          0.242247,
+          1.289406,
+          4.317128,
+          7.635087,
+          2.630781,
+          7.15441,
+          6.416428
+        ]
+      }
+    },
+    "word": {
+      "units": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "scores": {
+        "gradient_saliency": [
+          15.227975,
+          27.091938,
+          13.647646,
+          14.383953,
+          12.721241,
+          31.412951999999997,
+          31.770232999999998
+        ],
+        "integrated_gradients": [
+          19.298689,
+          67.274338,
+          19.955465,
+          18.482897,
+          25.734204,
+          57.713068,
+          73.145483
+        ],
+        "perturbation": [
+          3.647429,
+          6.691715,
+          2.664833,
+          1.917061,
+          0.8286479999999999,
+          13.241621,
+          16.201619
+        ]
+      }
+    },
+    "span": {
+      "units": [
+        {
+          "word_indices": [
+            0,
+            1
+          ],
+          "text": "Die Katze,",
+          "kinds": [
+            "noun_chunk"
+          ],
+          "scored_word_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "word_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "text": "Die Katze, die die Maus jagte, war müde.",
+          "kinds": [
+            "verb_subtree"
+          ],
+          "scored_word_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "word_indices": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "text": "die die Maus jagte,",
+          "kinds": [
+            "verb_subtree"
+          ],
+          "scored_word_indices": [
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "word_indices": [
+            3,
+            4
+          ],
+          "text": "die Maus",
+          "kinds": [
+            "noun_chunk"
+          ],
+          "scored_word_indices": [
+            3,
+            4
+          ]
+        }
+      ],
+      "scores": {
+        "gradient_saliency": [
+          42.319913,
+          146.255938,
+          72.165792,
+          27.105193999999997
+        ],
+        "integrated_gradients": [
+          86.573027,
+          281.604144,
+          121.885634,
+          44.217101
+        ],
+        "perturbation": [
+          10.339144000000001,
+          45.192926,
+          18.652163,
+          2.7457089999999997
+        ]
+      }
+    }
+  }
+}

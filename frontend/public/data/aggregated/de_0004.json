@@ -1,0 +1,230 @@
+{
+  "sentence_id": "de_0004",
+  "language": "de",
+  "levels": {
+    "subword": {
+      "units": [
+        {
+          "subword": "Stark",
+          "word_index": 0
+        },
+        {
+          "subword": "##er",
+          "word_index": 0
+        },
+        {
+          "subword": "Reg",
+          "word_index": 1
+        },
+        {
+          "subword": "##en",
+          "word_index": 1
+        },
+        {
+          "subword": "ver",
+          "word_index": 2
+        },
+        {
+          "subword": "##z",
+          "word_index": 2
+        },
+        {
+          "subword": "##ög",
+          "word_index": 2
+        },
+        {
+          "subword": "##erte",
+          "word_index": 2
+        },
+        {
+          "subword": "den",
+          "word_index": 3
+        },
+        {
+          "subword": "Fl",
+          "word_index": 4
+        },
+        {
+          "subword": "##ug",
+          "word_index": 4
+        },
+        {
+          "subword": "um",
+          "word_index": 5
+        },
+        {
+          "subword": "Stunden",
+          "word_index": 7
+        },
+        {
+          "subword": ".",
+          "word_index": 7
+        }
+      ],
+      "scores": {
+        "gradient_saliency": [
+          4.546464,
+          2.480744,
+          5.45834,
+          2.287919,
+          2.473616,
+          2.397881,
+          5.498072,
+          4.688879,
+          3.894723,
+          3.704052,
+          3.857551,
+          5.740276,
+          17.401449,
+          4.24598
+        ],
+        "integrated_gradients": [
+          15.352655,
+          12.778286,
+          16.30109,
+          12.353928,
+          13.915559,
+          11.817734,
+          23.127319,
+          20.794323,
+          18.827658,
+          14.615295,
+          16.670984,
+          23.0909,
+          41.801643,
+          15.455869
+        ],
+        "perturbation": [
+          0.706501,
+          0.000458,
+          0.1361,
+          0.046667,
+          0.216286,
+          0.2125,
+          0.22473,
+          0.163776,
+          2.094479,
+          0.708504,
+          0.418139,
+          2.81138,
+          6.301008,
+          0.023548
+        ]
+      }
+    },
+    "word": {
+      "units": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "scores": {
+        "gradient_saliency": [
+          7.027208,
+          7.746259,
+          15.058447999999999,
+          3.894723,
+          7.561603,
+          5.740276,
+          21.647429
+        ],
+        "integrated_gradients": [
+          28.130941,
+          28.655018,
+          69.654935,
+          18.827658,
+          31.286279,
+          23.0909,
+          57.257512
+        ],
+        "perturbation": [
+          0.706959,
+          0.182767,
+          0.817292,
+          2.094479,
+          1.126643,
+          2.81138,
+          6.324556
+        ]
+      }
+    },
+    "span": {
+      "units": [
+        {
+          "word_indices": [
+            0,
+            1
+          ],
+          "text": "Starker Regen",
+          "kinds": [
+            "noun_chunk"
+          ],
+          "scored_word_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "word_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "text": "Starker Regen verzögerte den Flug um zwei Stunden.",
+          "kinds": [
+            "verb_subtree"
+          ],
+          "scored_word_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "word_indices": [
+            3,
+            4
+          ],
+          "text": "den Flug",
+          "kinds": [
+            "noun_chunk"
+          ],
+          "scored_word_indices": [
+            3,
+            4
+          ]
+        }
+      ],
+      "scores": {
+        "gradient_saliency": [
+          14.773467,
+          68.675946,
+          11.456326
+        ],
+        "integrated_gradients": [
+          56.785959,
+          256.903243,
+          50.113937
+        ],
+        "perturbation": [
+          0.889726,
+          14.064076,
+          3.2211220000000003
+        ]
+      }
+    }
+  }
+}
