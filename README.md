@@ -9,9 +9,11 @@ perturbation) agree with each other, for a masked-token-prediction task?
 This is RQ1 of the full proposal, scoped down to something buildable in a
 few weeks, in English and German.
 
-**[Live demo →](#)** — includes a "Try it yourself" tab where you can type any
-English or German sentence and watch the three attribution methods run on it
-in real time, not just browse the precomputed study data.
+**[Live demo →](https://explanation-unit-agreement.vercel.app)** — includes a
+"Try it yourself" tab where you can type any English or German sentence and
+watch the three attribution methods run on it in real time, not just browse
+the precomputed study data. The live backend runs on
+[Hugging Face Spaces](https://huggingface.co/spaces/iamvisheshsrivastava/explanation-unit-agreement-api).
 
 See `INTERFACES.md` for the exact file/data contract between the two halves
 of this project (model + attribution extraction vs. aggregation + analysis).
@@ -34,9 +36,12 @@ of this project (model + attribution extraction vs. aggregation + analysis).
   yourself" tab that calls the live backend
 - `backend/` — a small FastAPI service that runs the same attribution code
   (`src/attribution.py`, `src/aggregate.py`) on a sentence typed by a visitor,
-  on the fly, instead of reading precomputed JSON. Uses a lighter multilingual
-  model (DistilBERT) than the offline study (mBERT-base) so it fits in a
-  free-tier instance and responds in a couple of seconds.
+  on the fly, instead of reading precomputed JSON. For local development only.
+- `hf-space/` — the same live-inference backend, packaged to run on
+  [Hugging Face Spaces](https://huggingface.co/spaces/iamvisheshsrivastava/explanation-unit-agreement-api)
+  (free CPU tier, no billing needed). This is what the deployed frontend
+  actually calls. Both use a lighter multilingual model (DistilBERT) than the
+  offline study (mBERT-base) so inference stays fast and fits free hosting.
 
 ## Running the frontend
 
@@ -50,7 +55,7 @@ Regenerate `frontend/public/data/` after a pipeline re-run with:
 `python src/export_frontend_data.py` (plus copying `results/report/agreement.json`
 into `frontend/public/data/agreement.json`).
 
-## Running the live backend
+## Running the live backend locally
 
 ```
 cd backend
@@ -59,7 +64,8 @@ uvicorn main:app --reload --port 8711
 ```
 
 Set `VITE_API_URL` in `frontend/.env.local` to point the frontend at it (see
-`frontend/.env.example`).
+`frontend/.env.example`). The deployed frontend instead points at the
+Hugging Face Space in `hf-space/`.
 
 ## Result so far
 
