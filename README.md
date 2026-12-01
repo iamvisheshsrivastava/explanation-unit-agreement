@@ -47,7 +47,7 @@ Word units group subwords by `word_index`. Span units use spaCy noun chunks and 
 
 **Agreement.** For each sentence, method pair, and resolution:
 
-$$ \rho_{a,b}^{(s,\ell)} = \operatorname{corr}\left(\operatorname{rank}(A_a),\operatorname{rank}(A_b)\right) $$
+$$ \rho_{a,b}^{(s,\ell)} = \mathrm{corr}\left(\mathrm{rank}(A_a),\mathrm{rank}(A_b)\right) $$
 
 Pair correlations are averaged within sentences, then within languages. Percentile confidence intervals resample **sentences**, using 2,000 resamples and seed 42. Aggregation changes use method pairs defined at both levels within each matched sentence. Constant vectors and fewer than two units yield undefined correlations, retained as `null` rather than replaced with zero.
 
@@ -112,7 +112,3 @@ The analysis reads shared paths and seed from `config.yaml`. `n_sentences_per_la
 - Add integration-completeness checks and stricter mask selection.
 - Compare sum vs. mean aggregation and syntax vs. size-matched random spans.
 - Expand the corpus and report sensitivity to span count, token fragmentation, and target selection.
-
-## Background
-
-Integrated Gradients: Sundararajan, Taly & Yan (2017), [Axiomatic Attribution for Deep Networks](https://proceedings.mlr.press/v70/sundararajan17a.html). This repository explores attribution agreement; it does not claim that agreement alone validates an explanation.
