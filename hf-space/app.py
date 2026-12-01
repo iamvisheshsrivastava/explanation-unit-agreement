@@ -25,6 +25,7 @@ import random
 import time
 
 import gradio as gr
+import spaces
 from fastapi import HTTPException, Request
 from fastapi.responses import JSONResponse
 from pydantic import BaseModel
@@ -48,6 +49,7 @@ class AnalyzeRequest(BaseModel):
     language: str
 
 
+@spaces.GPU
 def _run_attribution(text: str, language: str) -> dict:
     rng = random.Random()
     return compute_attributions_for_sentence(
