@@ -1,10 +1,12 @@
 """Live inference API for the explanation-unit-agreement study, served on a
-Hugging Face Space (Gradio SDK -- Docker Spaces require a billing account,
-so the custom FastAPI routes below are mounted underneath a minimal Gradio
-UI instead; gradio is pinned to a pre-SSR release so Gradio's own server
-binds directly to the Space's expected port instead of going through the
-newer Node SSR proxy, which otherwise collides with running uvicorn
-ourselves).
+Hugging Face Space (Gradio SDK -- Docker Spaces require a billing account).
+
+The Space's own SSR proxy already owns the externally-exposed port, so the
+custom routes below are attached to Gradio's own launched FastAPI app
+*after* launch() returns, instead of running a second server. Starlette
+refuses to register new middleware on an app that has already started, so
+CORS is handled per-route with explicit headers rather than global
+middleware.
 
 Lets a visitor type any English or German sentence and see the same three
 attribution methods (gradient saliency, Integrated Gradients, perturbation)
@@ -20,11 +22,12 @@ mBERT-base and are unaffected by this choice.
 from __future__ import annotations
 
 import random
+import time
 
 import gradio as gr
 import spaces
-from fastapi import FastAPI, HTTPException
-from fastapi.middleware.cors import CORSMiddleware
+from fastapi import HTTPException, Request
+from fastapi.responses import JSONResponse
 from pydantic import BaseModel
 
 from attribution import compute_attributions_for_sentence, load_model
@@ -32,16 +35,13 @@ from aggregate import aggregate_sentence
 
 LIVE_MODEL_NAME = "distilbert-base-multilingual-cased"
 MAX_WORDS = 40
+CORS_HEADERS = {
+    "Access-Control-Allow-Origin": "*",
+    "Access-Control-Allow-Methods": "POST, GET, OPTIONS",
+    "Access-Control-Allow-Headers": "Content-Type",
+}
 
 _tokenizer, _model = load_model(LIVE_MODEL_NAME)
-
-app = FastAPI(title="Explanation Unit Agreement -- Live Demo")
-app.add_middleware(
-    CORSMiddleware,
-    allow_origins=["*"],
-    allow_methods=["POST"],
-    allow_headers=["*"],
-)
 
 
 class AnalyzeRequest(BaseModel):
@@ -57,13 +57,45 @@ def _run_attribution(text: str, language: str) -> dict:
     )
 
 
+with gr.Blocks(title="Explanation Unit Agreement -- API") as demo:
+    gr.Markdown(
+        "# Explanation Unit Agreement -- live inference API\n"
+        "This Space serves the backend for the "
+        "[explanation-unit-agreement](https://explanation-unit-agreement.vercel.app) "
+        "frontend. There is no UI here -- the endpoints are `POST /analyze` "
+        "and `GET /health`."
+    )
+
+demo.queue()
+demo.launch(server_name="0.0.0.0", server_port=7860, prevent_thread_lock=True)
+
+app = demo.app
+
+
+@app.exception_handler(HTTPException)
+async def _cors_http_exception_handler(request: Request, exc: HTTPException) -> JSONResponse:
+    return JSONResponse(
+        {"detail": exc.detail}, status_code=exc.status_code, headers=CORS_HEADERS
+    )
+
+
 @app.get("/health")
-def health() -> dict:
-    return {"ok": _model is not None}
+def health() -> JSONResponse:
+    return JSONResponse({"ok": _model is not None}, headers=CORS_HEADERS)
+
+
+@app.options("/analyze")
+def analyze_options() -> JSONResponse:
+    return JSONResponse({}, headers=CORS_HEADERS)
 
 
 @app.post("/analyze")
-def analyze(req: AnalyzeRequest) -> dict:
+async def analyze(request: Request) -> JSONResponse:
+    try:
+        req = AnalyzeRequest(**(await request.json()))
+    except Exception:
+        raise HTTPException(400, "invalid request body")
+
     if req.language not in {"en", "de"}:
         raise HTTPException(400, "language must be 'en' or 'de'")
     text = req.text.strip()
@@ -87,21 +119,10 @@ def analyze(req: AnalyzeRequest) -> dict:
     except RuntimeError as exc:
         raise HTTPException(500, str(exc))
 
-    return {"record": record, "aggregated": aggregated}
-
-
-with gr.Blocks(title="Explanation Unit Agreement -- API") as demo:
-    gr.Markdown(
-        "# Explanation Unit Agreement -- live inference API\n"
-        "This Space serves the backend for the "
-        "[explanation-unit-agreement](https://explanation-unit-agreement.vercel.app) "
-        "frontend. There is no UI here -- the endpoints are `POST /analyze` "
-        "and `GET /health`."
+    return JSONResponse(
+        {"record": record, "aggregated": aggregated}, headers=CORS_HEADERS
     )
 
-app = gr.mount_gradio_app(app, demo, path="/ui")
 
-if __name__ == "__main__":
-    import uvicorn
-
-    uvicorn.run(app, host="0.0.0.0", port=7860)
+while True:
+    time.sleep(3600)

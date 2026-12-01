@@ -1,5 +1,5 @@
 --extra-index-url https://download.pytorch.org/whl/cpu
-gradio==4.44.1
+gradio
 spaces
 fastapi>=0.110
 uvicorn[standard]>=0.29
