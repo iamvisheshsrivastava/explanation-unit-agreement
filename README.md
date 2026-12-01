@@ -9,11 +9,11 @@ perturbation) agree with each other, for a masked-token-prediction task?
 This is RQ1 of the full proposal, scoped down to something buildable in a
 few weeks, in English and German.
 
-**[Live demo →](https://explanation-unit-agreement.vercel.app)** — includes a
-"Try it yourself" tab where you can type any English or German sentence and
-watch the three attribution methods run on it in real time, not just browse
-the precomputed study data. The live backend runs on
-[Hugging Face Spaces](https://huggingface.co/spaces/iamvisheshsrivastava/explanation-unit-agreement-api).
+**[Live demo →](https://explanation-unit-agreement.vercel.app)** — an overview
+chart and a sentence-by-sentence explorer over the precomputed study data. A
+"type your own sentence" live-inference mode exists ([Hugging Face Space](https://huggingface.co/spaces/iamvisheshsrivastava/explanation-unit-agreement-api),
+code in `hf-space/`) but isn't linked from the frontend yet -- the free
+ZeroGPU tier's quota wasn't reliable enough for a visitor-facing demo.
 
 See `INTERFACES.md` for the exact file/data contract between the two halves
 of this project (model + attribution extraction vs. aggregation + analysis).
@@ -32,8 +32,7 @@ of this project (model + attribution extraction vs. aggregation + analysis).
 - `results/report/` — final plots and markdown summary
 - `app.py` — local Streamlit viewer (quick, no build step)
 - `frontend/` — the primary viewer: a React + Vite + Tailwind single-page app
-  reading the precomputed JSON in `frontend/public/data/`, plus a "Try it
-  yourself" tab that calls the live backend
+  reading the precomputed JSON in `frontend/public/data/`
 - `backend/` — a small FastAPI service that runs the same attribution code
   (`src/attribution.py`, `src/aggregate.py`) on a sentence typed by a visitor,
   on the fly, instead of reading precomputed JSON. For local development only.
