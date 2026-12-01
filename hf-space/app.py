@@ -1,7 +1,8 @@
 """Live inference API for the explanation-unit-agreement study, served on a
 Hugging Face Space (Gradio SDK -- Docker Spaces require a billing account,
-so the custom FastAPI routes below are mounted underneath a minimal Gradio
-UI instead; Gradio's own server exposes both).
+so the custom FastAPI routes below are attached to Gradio's own launched
+app instead of running a separate server, which avoids a port conflict with
+the Space's own process supervisor).
 
 Lets a visitor type any English or German sentence and see the same three
 attribution methods (gradient saliency, Integrated Gradients, perturbation)
@@ -17,10 +18,11 @@ mBERT-base and are unaffected by this choice.
 from __future__ import annotations
 
 import random
+import time
 
 import gradio as gr
 import spaces
-from fastapi import FastAPI, HTTPException
+from fastapi import HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 
@@ -30,32 +32,12 @@ from aggregate import aggregate_sentence
 LIVE_MODEL_NAME = "distilbert-base-multilingual-cased"
 MAX_WORDS = 40
 
-app = FastAPI(title="Explanation Unit Agreement -- Live Demo")
-app.add_middleware(
-    CORSMiddleware,
-    allow_origins=["*"],
-    allow_methods=["POST"],
-    allow_headers=["*"],
-)
-
-_tokenizer = None
-_model = None
+_tokenizer, _model = load_model(LIVE_MODEL_NAME)
 
 
 class AnalyzeRequest(BaseModel):
     text: str
     language: str
-
-
-@app.on_event("startup")
-def _load() -> None:
-    global _tokenizer, _model
-    _tokenizer, _model = load_model(LIVE_MODEL_NAME)
-
-
-@app.get("/health")
-def health() -> dict:
-    return {"ok": _model is not None}
 
 
 @spaces.GPU
@@ -64,6 +46,32 @@ def _run_attribution(text: str, language: str) -> dict:
     return compute_attributions_for_sentence(
         text, language, "live", _tokenizer, _model, rng
     )
+
+
+with gr.Blocks(title="Explanation Unit Agreement -- API") as demo:
+    gr.Markdown(
+        "# Explanation Unit Agreement -- live inference API\n"
+        "This Space serves the backend for the "
+        "[explanation-unit-agreement](https://explanation-unit-agreement.vercel.app) "
+        "frontend. There is no UI here -- the endpoints are `POST /analyze` "
+        "and `GET /health`."
+    )
+
+demo.queue()
+demo.launch(server_name="0.0.0.0", server_port=7860, prevent_thread_lock=True)
+
+app = demo.app
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],
+    allow_methods=["POST"],
+    allow_headers=["*"],
+)
+
+
+@app.get("/health")
+def health() -> dict:
+    return {"ok": _model is not None}
 
 
 @app.post("/analyze")
@@ -94,18 +102,5 @@ def analyze(req: AnalyzeRequest) -> dict:
     return {"record": record, "aggregated": aggregated}
 
 
-with gr.Blocks(title="Explanation Unit Agreement -- API") as demo:
-    gr.Markdown(
-        "# Explanation Unit Agreement -- live inference API\n"
-        "This Space serves the backend for the "
-        "[explanation-unit-agreement](https://explanation-unit-agreement.vercel.app) "
-        "frontend. There is no UI here -- the endpoints are `POST /analyze` "
-        "and `GET /health`."
-    )
-
-app = gr.mount_gradio_app(app, demo, path="/ui")
-
-if __name__ == "__main__":
-    import uvicorn
-
-    uvicorn.run(app, host="0.0.0.0", port=7860)
+while True:
+    time.sleep(3600)
