@@ -1,6 +1,5 @@
 --extra-index-url https://download.pytorch.org/whl/cpu
 gradio
-spaces
 fastapi>=0.110
 uvicorn[standard]>=0.29
 torch>=2.0
