@@ -29,7 +29,7 @@ export function AgreementChart({ overall }: { overall: OverallRow[] }) {
   const plotW = WIDTH - MARGIN.left - MARGIN.right
   const plotH = HEIGHT - MARGIN.top - MARGIN.bottom
   const yMax = 1
-  const yMin = 0
+  const yMin = -1
   const yScale = (v: number) => plotH - ((v - yMin) / (yMax - yMin)) * plotH
 
   const groupWidth = plotW / LEVELS.length
@@ -82,10 +82,10 @@ export function AgreementChart({ overall }: { overall: OverallRow[] }) {
           </tbody>
         </table>
       ) : (
-        <div className="flex gap-6 items-start">
-          <svg width={WIDTH} height={HEIGHT} role="img" aria-label="Mean attribution-method agreement by aggregation level and language">
+        <div className="chart-layout">
+          <svg className="agreement-svg" viewBox={`0 0 ${WIDTH} ${HEIGHT}`} role="img" aria-label="Mean attribution-method agreement by aggregation level and language">
             <g transform={`translate(${MARGIN.left},${MARGIN.top})`}>
-              {[0, 0.25, 0.5, 0.75, 1].map((tick) => (
+              {[-1, -0.5, 0, 0.5, 1].map((tick) => (
                 <g key={tick}>
                   <line
                     x1={0}
@@ -120,12 +120,17 @@ export function AgreementChart({ overall }: { overall: OverallRow[] }) {
                       const row = lookup.get(`${lang}|${level}`)
                       const mean = row?.mean ?? 0
                       const barX = groupX + li * (BAR_WIDTH + BAR_GAP)
-                      const barY = yScale(mean)
-                      const barH = plotH - barY
+                      const barY = Math.min(yScale(mean), yScale(0))
+                      const barH = Math.abs(yScale(0) - yScale(mean))
                       const isHovered = hovered === row
                       return (
                         <g
                           key={lang}
+                          tabIndex={0}
+                          role="img"
+                          aria-label={`${LANG_LABEL[lang]}, ${level}: ${row?.mean?.toFixed(3) ?? 'unavailable'}`}
+                          onFocus={() => row && setHovered(row)}
+                          onBlur={() => setHovered(null)}
                           onMouseEnter={() => row && setHovered(row)}
                           onMouseLeave={() => setHovered(null)}
                           style={{ cursor: row ? 'pointer' : 'default' }}
@@ -173,7 +178,7 @@ export function AgreementChart({ overall }: { overall: OverallRow[] }) {
                   mean ρ = {hovered.mean?.toFixed(3)}
                 </div>
                 <div className="tabular-nums text-xs mt-0.5" style={{ color: 'var(--text-muted)' }}>
-                  95% CI [{hovered.ci_low?.toFixed(3)}, {hovered.ci_high?.toFixed(3)}]
+                  CI [{hovered.ci_low?.toFixed(3)}, {hovered.ci_high?.toFixed(3)}]
                 </div>
                 <div className="text-xs mt-1" style={{ color: 'var(--text-muted)' }}>
                   {hovered.n_valid} / {hovered.n_total} sentences

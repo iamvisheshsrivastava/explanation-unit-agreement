@@ -20,7 +20,7 @@ export function wordColorIntensities(units: Units, scores: number[]): Map<number
 }
 
 export function HighlightedSentence({ text, colors }: { text: string; colors: Map<number, number> }) {
-  const words = text.split(' ')
+  const words = text.trim().split(/\s+/)
   return (
     <p className="leading-loose text-[15px]">
       {words.map((word, i) => {

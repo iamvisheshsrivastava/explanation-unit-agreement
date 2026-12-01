@@ -23,10 +23,13 @@ export interface ChangeRow {
   n_total: number
 }
 
+export interface PairRow extends OverallRow { method_a: Method; method_b: Method }
+export interface SentenceRow { sentence_id: string; language: Language; level: Level; method_a: Method; method_b: Method; rho: number | null; n_units: number }
+
 export interface AgreementReport {
-  sentence_results: unknown[]
+  sentence_results: SentenceRow[]
   summary: {
-    by_pair: unknown[]
+    by_pair: PairRow[]
     overall: OverallRow[]
     changes: ChangeRow[]
     bootstrap: { n_resamples: number; confidence: number; seed: number }
