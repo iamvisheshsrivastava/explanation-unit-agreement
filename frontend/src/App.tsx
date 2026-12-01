@@ -1,9 +1,10 @@
 import { useEffect, useState } from 'react'
 import { AgreementChart } from './AgreementChart'
 import { SentenceExplorer } from './SentenceExplorer'
+import { LiveDemo } from './LiveDemo'
 import type { AgreementReport } from './types'
 
-type Tab = 'overview' | 'explorer'
+type Tab = 'overview' | 'explorer' | 'live'
 
 function App() {
   const [tab, setTab] = useState<Tab>('overview')
@@ -31,7 +32,7 @@ function App() {
         </p>
 
         <div className="flex gap-6 border-b mb-8" style={{ borderColor: 'var(--gridline)' }}>
-          {(['overview', 'explorer'] as Tab[]).map((t) => (
+          {(['overview', 'explorer', 'live'] as Tab[]).map((t) => (
             <button
               key={t}
               onClick={() => setTab(t)}
@@ -42,7 +43,7 @@ function App() {
                 borderBottom: tab === t ? '2px solid var(--text-primary)' : '2px solid transparent',
               }}
             >
-              {t === 'overview' ? 'Overview' : 'Sentence explorer'}
+              {t === 'overview' ? 'Overview' : t === 'explorer' ? 'Sentence explorer' : 'Try it yourself'}
             </button>
           ))}
         </div>
@@ -74,7 +75,7 @@ function App() {
               </div>
             )}
           </section>
-        ) : (
+        ) : tab === 'explorer' ? (
           <section>
             <h2 className="text-xl mb-1">Sentence explorer</h2>
             <p className="text-sm mb-6" style={{ color: 'var(--text-muted)', fontFamily: 'var(--sans)' }}>
@@ -82,6 +83,15 @@ function App() {
               importance, at subword, word, or syntactic-span level.
             </p>
             <SentenceExplorer />
+          </section>
+        ) : (
+          <section>
+            <h2 className="text-xl mb-1">Try it yourself</h2>
+            <p className="text-sm mb-6" style={{ color: 'var(--text-muted)', fontFamily: 'var(--sans)' }}>
+              Type any sentence and see the model compute attributions live, not from
+              the precomputed study data.
+            </p>
+            <LiveDemo />
           </section>
         )}
 

@@ -9,6 +9,10 @@ perturbation) agree with each other, for a masked-token-prediction task?
 This is RQ1 of the full proposal, scoped down to something buildable in a
 few weeks, in English and German.
 
+**[Live demo →](#)** — includes a "Try it yourself" tab where you can type any
+English or German sentence and watch the three attribution methods run on it
+in real time, not just browse the precomputed study data.
+
 See `INTERFACES.md` for the exact file/data contract between the two halves
 of this project (model + attribution extraction vs. aggregation + analysis).
 
@@ -26,7 +30,13 @@ of this project (model + attribution extraction vs. aggregation + analysis).
 - `results/report/` — final plots and markdown summary
 - `app.py` — local Streamlit viewer (quick, no build step)
 - `frontend/` — the primary viewer: a React + Vite + Tailwind single-page app
-  reading the precomputed JSON in `frontend/public/data/`
+  reading the precomputed JSON in `frontend/public/data/`, plus a "Try it
+  yourself" tab that calls the live backend
+- `backend/` — a small FastAPI service that runs the same attribution code
+  (`src/attribution.py`, `src/aggregate.py`) on a sentence typed by a visitor,
+  on the fly, instead of reading precomputed JSON. Uses a lighter multilingual
+  model (DistilBERT) than the offline study (mBERT-base) so it fits in a
+  free-tier instance and responds in a couple of seconds.
 
 ## Running the frontend
 
@@ -39,6 +49,17 @@ npm run dev
 Regenerate `frontend/public/data/` after a pipeline re-run with:
 `python src/export_frontend_data.py` (plus copying `results/report/agreement.json`
 into `frontend/public/data/agreement.json`).
+
+## Running the live backend
+
+```
+cd backend
+pip install -r requirements.txt
+uvicorn main:app --reload --port 8711
+```
+
+Set `VITE_API_URL` in `frontend/.env.local` to point the frontend at it (see
+`frontend/.env.example`).
 
 ## Result so far
 

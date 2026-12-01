@@ -1,48 +1,12 @@
 import { useEffect, useMemo, useState } from 'react'
-import type { AggregatedSentence, Level, Method, SentenceIndexEntry } from './types'
+import type { Level, Method, SentenceIndexEntry } from './types'
+import { wordColorIntensities, HighlightedSentence } from './highlight'
 
 const LEVELS: Level[] = ['subword', 'word', 'span']
 const METHOD_LABEL: Record<Method, string> = {
   gradient_saliency: 'Gradient saliency',
   integrated_gradients: 'Integrated Gradients',
   perturbation: 'Perturbation',
-}
-
-function wordColorIntensities(
-  units: AggregatedSentence['levels']['subword']['units'] | AggregatedSentence['levels']['word']['units'] | AggregatedSentence['levels']['span']['units'],
-  scores: number[],
-): Map<number, number> {
-  const maxAbs = Math.max(...scores.map((s) => Math.abs(s)), 1e-9)
-  const colors = new Map<number, number>()
-  units.forEach((unit, i) => {
-    const intensity = Math.abs(scores[i]) / maxAbs
-    let indices: number[] = []
-    if (typeof unit === 'number') indices = [unit]
-    else if ('word_index' in unit) indices = [unit.word_index]
-    else if ('scored_word_indices' in unit) indices = unit.scored_word_indices
-    indices.forEach((idx) => colors.set(idx, Math.max(colors.get(idx) ?? 0, intensity)))
-  })
-  return colors
-}
-
-function HighlightedSentence({ text, colors }: { text: string; colors: Map<number, number> }) {
-  const words = text.split(' ')
-  return (
-    <p className="leading-loose text-[15px]">
-      {words.map((word, i) => {
-        const intensity = colors.get(i) ?? 0
-        return (
-          <span
-            key={i}
-            className="inline-block mr-1 mb-1 px-1.5 py-0.5 rounded"
-            style={{ background: `rgba(42, 120, 214, ${intensity.toFixed(2)})` }}
-          >
-            {word}
-          </span>
-        )
-      })}
-    </p>
-  )
 }
 
 export function SentenceExplorer() {
