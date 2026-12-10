@@ -112,3 +112,7 @@ The analysis reads shared paths and seed from `config.yaml`. `n_sentences_per_la
 - Add integration-completeness checks and stricter mask selection.
 - Compare sum vs. mean aggregation and syntax vs. size-matched random spans.
 - Expand the corpus and report sensitivity to span count, token fragmentation, and target selection.
+
+## Contributing
+
+Contributions are welcome. Open an issue or PR, or check issues labeled [`good first issue`](https://github.com/iamvisheshsrivastava/explanation-unit-agreement/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) if you want a place to start.
