@@ -116,3 +116,7 @@ The analysis reads shared paths and seed from `config.yaml`. `n_sentences_per_la
 ## Contributing
 
 Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for dev setup across the pipeline, dashboard, and inference sandbox, or check issues labeled [`good first issue`](https://github.com/iamvisheshsrivastava/explanation-unit-agreement/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) if you want a place to start.
+
+## License
+
+This project is licensed under the MIT License. See [LICENSE](LICENSE).
